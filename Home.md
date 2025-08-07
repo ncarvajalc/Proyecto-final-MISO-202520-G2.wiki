@@ -3,4 +3,4 @@
 ## Contenido
 
 - [Registro de reuniones](./registro-reuniones)
-- [Épicas, features e historias de usuario](./epicas-features-e-historias-de-usuario)
+- [Épicas, features e historias de usuario](./épicas-features-e-historias-de-usuario)
