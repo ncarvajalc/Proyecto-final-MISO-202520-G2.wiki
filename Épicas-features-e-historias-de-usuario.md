@@ -149,3 +149,51 @@ Busca garantizar la protección de la información, el control de acceso y la tr
 | **Nombre**              | Auditar operaciones sensibles                                                                                                                                                                                                                                                                |
 | **Descripción**         | Como auditor de TI, quiero consultar un log detallado de cambios en inventario, pedidos y rutas con filtros por usuario y fecha, para cumplir con la normativa vigente.                                                                                                                                 |
 | **Criterios de aceptación** | - Permite filtrar registros por usuario, rol, tipo de operación (inventario, pedido, ruta), rango de fechas y estado previo/posterior.<br>- Cada entrada incluye: timestamp (UTC), ID de usuario, rol, dirección IP, operación realizada, valores antes y después.<br>- Búsqueda y paginación en ≤ 2 s para conjuntos de hasta 100 000 registros.<br>- Exportación de resultados a CSV y PDF manteniendo la estructura de campos.<br>- Logs cifrados en repositorio con retención mínima de 365 días y respaldo automático.<br>- Solo roles con permiso “Auditor” o “Dirección” pueden acceder al módulo de auditoría.<br>- Todas las consultas al log quedan registradas con usuario y timestamp para trazabilidad.<br>- Cumple con normativas de seguridad relevantes (ISO 27001, GDPR, regulaciones locales). |
+
+## EP-M01: Potenciación de la Gestión Comercial en Campo  
+**Descripción épica:**  
+Busca transformar el trabajo de los 150 gerentes de cuenta de MediSupply en los cuatro países donde opera la compañía. El objetivo es superar las limitaciones actuales, como la falta de acceso a inventario en tiempo real (lo que lleva a promesas incumplidas y reprogramación de pedidos), la poca sistematización de la información de campo y la ausencia de herramientas que integren alertas sanitarias o pronósticos epidemiológicos para recomendaciones de productos.
+
+---
+
+### FEAT-09: Consulta y toma de pedidos  
+**Descripción feature:**  
+Permite a los gerentes de cuenta crear pedidos en línea desde la aplicación móvil, consultando el inventario en tiempo real y obteniendo el tiempo de entrega estimado en menos de 2 segundos. Los vendedores también pueden visualizar el historial de compras del cliente.
+
+#### HU-M01: Consultar disponibilidad en tiempo real  
+| Campo                   | Detalle                                                                                              |
+|-------------------------|------------------------------------------------------------------------------------------------------|
+| **Identificador**       | HU-M01                                                                                               |
+| **Nombre**              | Consultar disponibilidad en tiempo real                                                              |
+| **Descripción**         | Como vendedor, quiero consultar disponibilidad por bodega, para confirmar ventas con certeza.         |
+| **Criterios de aceptación** | - Muestra stock disponible y fecha de vencimiento de cada lote por bodega.<br>- Tiempo de respuesta ≤ 2 s al consultar cualquier SKU (hasta 5 500 referencias).<br>- Datos sincronizados en tiempo real con el sistema central (< 1 s de latencia de actualización).<br>- Permite filtrar por bodega, SKU y rango mínimo de unidades.<br>- Soporta hasta 800 consultas simultáneas sin degradar rendimiento. |
+
+#### HU-M02: Crear pedido en línea  
+| Campo                   | Detalle                                                                                              |
+|-------------------------|------------------------------------------------------------------------------------------------------|
+| **Identificador**       | HU-M02                                                                                               |
+| **Nombre**              | Crear pedido en línea                                                                                 |
+| **Descripción**         | Como vendedor, quiero registrar un pedido durante la visita y obtener tiempo de entrega < 2 s, para agilizar cierre. |
+| **Criterios de aceptación** | - Valida disponibilidad en todas las bodegas antes de aceptar el pedido.<br>- Calcula y muestra tiempo de entrega estimado en ≤ 2 s.<br>- Registra pedido con: cliente, artículos (SKU y cantidad), vendedor, fecha, bodega de origen.<br>- Confirma registro con número de pedido y notificación push al cliente.<br>- Sincroniza offline (cache local) y resuelve conflicto si cambia stock (< 5 s al reconectar).<br>- Soporta picos de hasta 100 pedidos/min sin fallos. |
+
+---
+
+### FEAT-10: Rutas y visitas  
+**Descripción feature:**  
+Dotar a la fuerza de ventas con la capacidad de consultar su ruta de visitas programadas para el día desde la aplicación móvil, incluyendo tiempos de desplazamiento. Permite el registro detallado de cada visita con geolocalización, contactos, hallazgos clínicos o técnicos, y la captura de evidencia visual.
+
+#### HU-M03: Consultar ruta del día  
+| Campo                   | Detalle                                                                                              |
+|-------------------------|------------------------------------------------------------------------------------------------------|
+| **Identificador**       | HU-M03                                                                                               |
+| **Nombre**              | Consultar ruta del día                                                                               |
+| **Descripción**         | Como vendedor, quiero ver mi ruta optimizada para el día con tiempos de desplazamiento.             |
+| **Criterios de aceptación** | - Genera ruta para hasta 20 visitas diarias, considerando prioridad clínica y distancia.<br>- Tiempo de cálculo y visualización ≤ 3 s.<br>- Muestra mapa con puntos de visita, orden óptimo y tiempo estimado entre paradas.<br>- Actualiza dinámicamente si hay incidencias (tráfico, cambios de última hora).<br>- Permite marcar visitas completadas y recalcular ruta restante en ≤ 2 s. |
+
+#### HU-M04: Registrar visita  
+| Campo                   | Detalle                                                                                              |
+|-------------------------|------------------------------------------------------------------------------------------------------|
+| **Identificador**       | HU-M04                                                                                               |
+| **Nombre**              | Registrar visita                                                                                      |
+| **Descripción**         | Como vendedor, quiero registrar geolocalización, contacto y hallazgos, para alimentar el CRM.        |
+| **Criterios de aceptación** | - Captura GPS automático al inicio y fin de la visita.<br>- Registro obligatorio de: cliente, contacto, hora de inicio/fin, hallazgos y recomendaciones.<br>- Permite adjuntar hasta 5 fotos o videos como evidencia.<br>- Sincronización automática en ≤ 5 s cuando hay conectividad; modo offline con reintento.<br>- Genera resumen automático en CRM con fecha, usuario y datos clínicos/técnicos recogidos.<br>- Permite agregar etiquetas de alerta sanitaria (p.ej. pronóstico epidemiológico) para recomendaciones de producto. |
