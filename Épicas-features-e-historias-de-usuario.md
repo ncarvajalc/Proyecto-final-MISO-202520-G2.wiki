@@ -140,7 +140,7 @@ Como director de tecnología y operaciones de MediSupply, quiero garantizar la p
 
 ### FEAT-08: Control de acceso y trazabilidad  
 **Descripción feature:**  
-Busca garantizar la protección de la información, el control de acceso y la trazabilidad de las operaciones, asegurando la integridad, confidencialidad y disponibilidad de los datos. Este se implementa mediante un control de acceso estricto por roles (compras, logística, ventas, supervisión, dirección), autenticación multifactor y cifrado de datos sensibles (productos restringidos, información institucional, trazabilidad de medicamentos).
+Yo como usuario del sistema quiero que se garantice la protección de la información mediante control de acceso por roles, autenticación multifactor y cifrado de datos sensibles, para asegurar la integridad, confidencialidad y disponibilidad de los datos.
 
 #### HU-S01: Auditar operaciones sensibles  
 | Campo                   | Detalle                                                                                                                                                                                                                                                                                       |
@@ -152,13 +152,13 @@ Busca garantizar la protección de la información, el control de acceso y la tr
 
 ## EP-M01: Potenciación de la Gestión Comercial en Campo  
 **Descripción épica:**  
-Busca transformar el trabajo de los 150 gerentes de cuenta de MediSupply en los cuatro países donde opera la compañía. El objetivo es superar las limitaciones actuales, como la falta de acceso a inventario en tiempo real (lo que lleva a promesas incumplidas y reprogramación de pedidos), la poca sistematización de la información de campo y la ausencia de herramientas que integren alertas sanitarias o pronósticos epidemiológicos para recomendaciones de productos.
+Yo como gerente de cuenta de MediSupply quiero contar con acceso a inventario en tiempo real, herramientas que integren alertas sanitarias y pronósticos epidemiológicos, y una mejor sistematización de la información de campo, para evitar promesas incumplidas, reprocesos en pedidos y mejorar mis recomendaciones de productos
 
 ---
 
 ### FEAT-09: Consulta y toma de pedidos  
 **Descripción feature:**  
-Permite a los gerentes de cuenta crear pedidos en línea desde la aplicación móvil, consultando el inventario en tiempo real y obteniendo el tiempo de entrega estimado en menos de 2 segundos. Los vendedores también pueden visualizar el historial de compras del cliente.
+Yo como gerente de cuenta quiero crear pedidos en línea desde la aplicación móvil, consultando el inventario en tiempo real y obteniendo el tiempo de entrega estimado en menos de 2 segundos, para brindar un mejor servicio al cliente.
 
 #### HU-M01: Consultar disponibilidad en tiempo real  
 | Campo                   | Detalle                                                                                              |
@@ -180,7 +180,7 @@ Permite a los gerentes de cuenta crear pedidos en línea desde la aplicación m�
 
 ### FEAT-10: Rutas y visitas  
 **Descripción feature:**  
-Dotar a la fuerza de ventas con la capacidad de consultar su ruta de visitas programadas para el día desde la aplicación móvil, incluyendo tiempos de desplazamiento. Permite el registro detallado de cada visita con geolocalización, contactos, hallazgos clínicos o técnicos, y la captura de evidencia visual.
+Yo como miembro de la fuerza de ventas quiero registrar detalladamente cada visita con geolocalización, contactos, hallazgos clínicos o técnicos, y evidencia visual, para asegurar la trazabilidad y calidad de la información recolectada en campo.
 
 #### HU-M03: Consultar ruta del día  
 | Campo                   | Detalle                                                                                              |
