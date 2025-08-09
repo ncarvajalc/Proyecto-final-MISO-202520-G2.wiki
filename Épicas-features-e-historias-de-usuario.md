@@ -229,7 +229,7 @@ Yo como cliente de MediSupply quiero registrarme y gestionar mis pedidos directa
 
 ---
 
-### FEAT-01: Portal de pedidos y seguimiento
+### FEAT-13: Portal de pedidos y seguimiento
 **Descripción feature:**  
 Como cliente institucional o gerente de cuenta, accedo a un portal centralizado donde puedo registrar pedidos, consultar el estado de cada orden en tiempo real, visualizar entregas programadas y acceder al historial de compras, lo que me permite gestionar mis solicitudes de manera autónoma, reducir tiempos de espera y mejorar la trazabilidad y satisfacción en el proceso de abastecimiento
 
@@ -251,7 +251,7 @@ Como cliente institucional o gerente de cuenta, accedo a un portal centralizado 
 
 ---
 
-### FEAT-01: Catálogo y documentación
+### FEAT-14: Catálogo y documentación
 **Descripción feature:**  
 Como cliente quiero acceder a un catálogo digital centralizado que incluya información técnica, precios y documentación regulatoria actualizada de cada producto, con el fin de tomar decisiones informadas y garantizar el cumplimiento normativo en todos los países donde opera MediSupply.
 
@@ -263,7 +263,7 @@ Como cliente quiero acceder a un catálogo digital centralizado que incluya info
 | **Descripción**           | Como cliente, quiero ver fichas técnicas, precios y certificaciones, para decidir compras. |
 | **Criterios de aceptación** | - El cliente puede consultar la ficha técnica de cada producto desde el portal web o la app móvil antes de realizar una compra.<br>- La ficha técnica muestra información detallada: descripción, especificaciones, condiciones de almacenamiento y fabricante.<br>- El sistema presenta el precio actualizado de cada producto, incluyendo impuestos y condiciones especiales si aplican.<br>- El cliente puede visualizar las certificaciones sanitarias y regulatorias vigentes asociadas a cada producto.<br>- Toda la información se muestra de forma clara, organizada y accesible en menos de 2 segundos tras la consulta.<br>- La interfaz permite comparar productos por ficha técnica, precio y certificaciones para facilitar la toma de decisiones.<br>- El acceso a la información cumple con estándares de seguridad y confidencialidad. |
 
-### FEAT-01: Histórico
+### FEAT-15: Histórico
 **Descripción feature:**  
 Yo como cliente quiero acceder al historial completo de transacciones y documentación de mi institución para optimizar las decisiones de reabastecimiento y mantener trazabilidad completa de los pedidos mensuales procesados.
 
