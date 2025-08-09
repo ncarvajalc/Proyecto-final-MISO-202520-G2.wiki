@@ -223,89 +223,54 @@ Como representante de ventas, registro evidencia visual (fotos o videos) del uso
 | **Descripción**             | Como vendedor, quiero recibir recomendaciones de producto basadas en IA, para retroalimentar compras y soporte.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Criterios de aceptación** | - Captura **fotos** y **video (≤ 60 s)** con **cliente, GPS y timestamp**.<br>- **Offline**: encola y **sube automáticamente** al recuperar conexión.<br>- Entrega **recomendación** (SKU sugeridos y acciones) en **≤ 15 s**.<br>- Incluye **justificación** breve y **confianza** del modelo.<br>- Permite **aceptar/descartar** y **agregar al pedido** en un toque.<br>- Si detecta incidentes (cadena de frío/almacenamiento/uso), **crea ticket** para Soporte/Logística con enlace a la evidencia.<br>- **Privacidad**: consentimiento del cliente institucional y **cifrado** en tránsito y reposo. |
 
-
-
-
-
-
-
 ## EP-W06: Autogestión y Transparencia para Clientes Institucionales
 **Descripción épica:**  
 Yo como cliente de MediSupply quiero registrarme y gestionar mis pedidos directamente desde la plataforma para tener autonomía en mis procesos de compra.
 
 ---
 
-### FEAT-01: Portal de pedidos y seguimiento 
+### FEAT-01: Portal de pedidos y seguimiento
 **Descripción feature:**  
 Como cliente institucional o gerente de cuenta, accedo a un portal centralizado donde puedo registrar pedidos, consultar el estado de cada orden en tiempo real, visualizar entregas programadas y acceder al historial de compras, lo que me permite gestionar mis solicitudes de manera autónoma, reducir tiempos de espera y mejorar la trazabilidad y satisfacción en el proceso de abastecimiento
 
-#### HU-M07: Autogestión de pedidos 
-| Campo                     | Detalle                                                                                                                                                                                                                               |
-|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador**         | HU-M07                                                                                                                                                                                                                               |
-| **Nombre**                | Autogestión de pedidos                                                                                                                                                                                                   |
-| **Descripción**           | Como cliente institucional, quiero crear pedidos para gestionar mis compras 24/7.                                                                          |
-| **Criterios de aceptación** |  •  El cliente institucional puede acceder al portal web o app móvil en cualquier momento (24/7) para crear nuevos pedidos.
- •  El sistema permite seleccionar productos, cantidades y fechas de entrega deseadas desde un catálogo actualizado.
- •  La creación del pedido es confirmada de inmediato y el cliente recibe un número de orden y resumen de la solicitud.
- •  El sistema valida la disponibilidad de productos en tiempo real y notifica si algún producto no está disponible o requiere ajuste.
- •  El cliente puede consultar el historial de pedidos y repetir compras frecuentes de forma ágil.
- •  La interfaz es intuitiva, multilenguaje (español/inglés) y cumple con estándares de seguridad y confidencialidad.
- •  El proceso de creación de pedido responde en menos de 2 segundos y está disponible sin interrupciones (alta disponibilidad). |
+#### HU-M07: Autogestión de pedidos
+| Campo                     | Detalle |
+|---------------------------|---------|
+| **Identificador**         | HU-M07 |
+| **Nombre**                | Autogestión de pedidos |
+| **Descripción**           | Como cliente institucional, quiero crear pedidos para gestionar mis compras 24/7. |
+| **Criterios de aceptación** | - El cliente institucional puede acceder al portal web o app móvil en cualquier momento (24/7) para crear nuevos pedidos.<br>- El sistema permite seleccionar productos, cantidades y fechas de entrega deseadas desde un catálogo actualizado.<br>- La creación del pedido es confirmada de inmediato y el cliente recibe un número de orden y resumen de la solicitud.<br>- El sistema valida la disponibilidad de productos en tiempo real y notifica si algún producto no está disponible o requiere ajuste.<br>- El cliente puede consultar el historial de pedidos y repetir compras frecuentes de forma ágil.<br>- La interfaz es intuitiva, multilenguaje (español/inglés) y cumple con estándares de seguridad y confidencialidad.<br>- El proceso de creación de pedido responde en menos de 2 segundos y está disponible sin interrupciones (alta disponibilidad). |
 
-#### HU-M08: Rastrear estado del pedido  
-| Campo                     | Detalle                                                                                                                                                                                                                               |
-|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador**         | HU-M08                                                                                                                                                                                                                               |
-| **Nombre**                | Rastrear estado del pedido                                                                                                                                                                                                  |
-| **Descripción**           | Como cliente, quiero rastrear mi pedido en tiempo real, para planificar recursos.                                                              |
-| **Criterios de aceptación** | 
- •  El cliente puede consultar el estado actual de su pedido (recibido, en preparación, en tránsito, entregado o devuelto) desde el portal o la app en cualquier momento.
- •  El sistema muestra la ubicación en tiempo real del vehículo asignado para la entrega en un mapa, con actualización automática al menos cada 500 milisegundos.
- • El cliente visualiza el tiempo estimado de llegada del pedido y recibe notificaciones ante cambios relevantes en el estado o ruta.
- • La consulta del estado y ubicación del pedido responde en menos de 2 segundos.
- • El historial de pedidos y entregas previas está disponible para consulta y comparación.
- • El sistema es accesible desde dispositivos móviles y web, con interfaz intuitiva y segura. |
+#### HU-M08: Rastrear estado del pedido
+| Campo                     | Detalle |
+|---------------------------|---------|
+| **Identificador**         | HU-M08 |
+| **Nombre**                | Rastrear estado del pedido |
+| **Descripción**           | Como cliente, quiero rastrear mi pedido en tiempo real, para planificar recursos. |
+| **Criterios de aceptación** | - El cliente puede consultar el estado actual de su pedido (recibido, en preparación, en tránsito, entregado o devuelto) desde el portal o la app en cualquier momento.<br>- El sistema muestra la ubicación en tiempo real del vehículo asignado para la entrega en un mapa, con actualización automática al menos cada 500 milisegundos.<br>- El cliente visualiza el tiempo estimado de llegada del pedido y recibe notificaciones ante cambios relevantes en el estado o ruta.<br>- La consulta del estado y ubicación del pedido responde en menos de 2 segundos.<br>- El historial de pedidos y entregas previas está disponible para consulta y comparación.<br>- El sistema es accesible desde dispositivos móviles y web, con interfaz intuitiva y segura. |
 
 ---
 
-
-
-### FEAT-01: Catálogo y documentación 
+### FEAT-01: Catálogo y documentación
 **Descripción feature:**  
 Como cliente quiero acceder a un catálogo digital centralizado que incluya información técnica, precios y documentación regulatoria actualizada de cada producto, con el fin de tomar decisiones informadas y garantizar el cumplimiento normativo en todos los países donde opera MediSupply.
 
-#### HU-W01: Visualizar inventario vs. demanda  
-| Campo                     | Detalle                                                                                                                                                                                                                               |
-|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador**         | HU-M09                                                                                                                                                                                                                              |
-| **Nombre**                | Consultar catálogo y fichas                                                                                                                                                                                                   |
-| **Descripción**           | Como cliente, quiero ver fichas técnicas, precios y certificaciones, para decidir compras.                                                                          |
-| **Criterios de aceptación** | • El cliente puede consultar la ficha técnica de cada producto desde el portal web o la app móvil antes de realizar una compra.
- • La ficha técnica muestra información detallada: descripción, especificaciones, condiciones de almacenamiento y fabricante.
- • El sistema presenta el precio actualizado de cada producto, incluyendo impuestos y condiciones especiales si aplican.
- • El cliente puede visualizar las certificaciones sanitarias y regulatorias vigentes asociadas a cada producto.
- • Toda la información se muestra de forma clara, organizada y accesible en menos de 2 segundos tras la consulta.
- • La interfaz permite comparar productos por ficha técnica, precio y certificaciones para facilitar la toma de decisiones.
- • El acceso a la información cumple con estándares de seguridad y confidencialidad. |
-
+#### HU-W01: Visualizar inventario vs. demanda
+| Campo                     | Detalle |
+|---------------------------|---------|
+| **Identificador**         | HU-M09 |
+| **Nombre**                | Consultar catálogo y fichas |
+| **Descripción**           | Como cliente, quiero ver fichas técnicas, precios y certificaciones, para decidir compras. |
+| **Criterios de aceptación** | - El cliente puede consultar la ficha técnica de cada producto desde el portal web o la app móvil antes de realizar una compra.<br>- La ficha técnica muestra información detallada: descripción, especificaciones, condiciones de almacenamiento y fabricante.<br>- El sistema presenta el precio actualizado de cada producto, incluyendo impuestos y condiciones especiales si aplican.<br>- El cliente puede visualizar las certificaciones sanitarias y regulatorias vigentes asociadas a cada producto.<br>- Toda la información se muestra de forma clara, organizada y accesible en menos de 2 segundos tras la consulta.<br>- La interfaz permite comparar productos por ficha técnica, precio y certificaciones para facilitar la toma de decisiones.<br>- El acceso a la información cumple con estándares de seguridad y confidencialidad. |
 
 ### FEAT-01: Histórico
 **Descripción feature:**  
 Yo como cliente quiero acceder al historial completo de transacciones y documentación de mi institución para optimizar las decisiones de reabastecimiento y mantener trazabilidad completa de los pedidos mensuales procesados.
 
-#### HU-M10: Ver historial de compras 
-| Campo                     | Detalle                                                                                                                                                                                                                               |
-|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador**         | HU-M10                                                                                                                                                                                                                            |
-| **Nombre**                | Ver historial de compras                                                                                                                                                                                                  |
-| **Descripción**           | Como cliente, quiero revisar mis anteriores pedidos para obtener información inmediata de interés.                                                                          |
-| **Criterios de aceptación** | • El cliente puede acceder a un historial completo de pedidos previos desde el portal web o la app móvil.
- • El historial muestra detalles de cada pedido: fecha, productos solicitados, cantidades, estado, entregas, devoluciones y observaciones asociadas.
- • El cliente puede filtrar y buscar pedidos por rango de fechas, estado o producto.
- • La consulta del historial responde en menos de 2 segundos y permite visualizar información de manera clara y organizada.
- • El sistema permite descargar o exportar el historial de pedidos en formato estándar (ej. PDF, Excel).
- • La información está protegida bajo estándares de seguridad y solo es accesible para usuarios autorizados. |
-
-
----
+#### HU-M10: Ver historial de compras
+| Campo                     | Detalle |
+|---------------------------|---------|
+| **Identificador**         | HU-M10 |
+| **Nombre**                | Ver historial de compras |
+| **Descripción**           | Como cliente, quiero revisar mis anteriores pedidos para obtener información inmediata de interés. |
+| **Criterios de aceptación** | - El cliente puede acceder a un historial completo de pedidos previos desde el portal web o la app móvil.<br>- El historial muestra detalles de cada pedido: fecha, productos solicitados, cantidades, estado, entregas, devoluciones y observaciones asociadas.<br>- El cliente puede filtrar y buscar pedidos por rango de fechas, estado o producto.<br>- La consulta del historial responde en menos de 2 segundos y permite visualizar información de manera clara y organizada.<br>- El sistema permite descargar o exportar el historial de pedidos en formato estándar (ej. PDF, Excel).<br>- La información está protegida bajo estándares de seguridad y solo es accesible para usuarios autorizados. |
