@@ -255,7 +255,7 @@ Como cliente institucional o gerente de cuenta, accedo a un portal centralizado 
 **Descripción feature:**  
 Como cliente quiero acceder a un catálogo digital centralizado que incluya información técnica, precios y documentación regulatoria actualizada de cada producto, con el fin de tomar decisiones informadas y garantizar el cumplimiento normativo en todos los países donde opera MediSupply.
 
-#### HU-W01: Visualizar inventario vs. demanda
+#### HU-M09: Consultar catálogo y fichas
 | Campo                     | Detalle |
 |---------------------------|---------|
 | **Identificador**         | HU-M09 |
