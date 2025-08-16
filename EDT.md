@@ -20,7 +20,7 @@ Esta fase sienta las bases conceptuales y técnicas de todo el proyecto.
 
 #### Formato Arbol
 
-![EDT Proyecto 1 - Arbol](https://github.com/user-attachments/assets/9c403aac-6edd-4ba7-b903-095537d121fa)
+[![EDT Proyecto 1 - Arbol](https://github.com/user-attachments/assets/9c403aac-6edd-4ba7-b903-095537d121fa)](https://github.com/user-attachments/assets/9c403aac-6edd-4ba7-b903-095537d121fa)
 
 
 #### Formato tabular
@@ -87,7 +87,7 @@ En esta segunda fase, el plan y los diseños elaborados en la primera etapa se c
 
 #### Formato Arbol
 
-![EDT Proyecto 2 - Arbol](https://github.com/user-attachments/assets/cd9b5dd6-aa1c-413f-970a-ecc099db8e4c)
+[![EDT Proyecto 2 - Arbol](https://github.com/user-attachments/assets/cd9b5dd6-aa1c-413f-970a-ecc099db8e4c)](https://github.com/user-attachments/assets/cd9b5dd6-aa1c-413f-970a-ecc099db8e4c)
 
 #### Formato tabular
 
