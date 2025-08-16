@@ -1,3 +1,4 @@
+Para ver las imágenes con mayor detalle , por favor click derecho, abrir imagen 
 ### Modelo de Dominio
 <img width="1042" height="1079" alt="Modelo de dominio drawio" src="https://github.com/user-attachments/assets/869ddc71-308a-40ac-a879-6b6de3e57bdc" />
 
