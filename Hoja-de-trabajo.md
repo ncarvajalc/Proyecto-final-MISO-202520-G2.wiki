@@ -56,7 +56,7 @@
 - Actualización de condiciones legales y tributarias de un producto en ≤ **10 horas/hombre**.
 - Alertas automáticas por operaciones sospechosas, con capacidad de análisis en ≤ **2 segundos**.
 
-## Requisitos de calidad
+## Requisitos de calidad priorizados
 
 ### Disponibilidad
 
@@ -74,3 +74,12 @@ Esto significa aplicar medidas para que únicamente las personas autorizadas pue
 También implica contar con registros de todas las operaciones realizadas, de manera que cualquier actividad sospechosa se pueda detectar rápidamente.
 
 En términos prácticos, esto asegura la confianza de los clientes institucionales, el cumplimiento de las regulaciones sanitarias internacionales y la protección de la reputación de la empresa.
+
+## Backlog de arquitectura
+
+A continuación se encuentra el backlog de arquitectura en Jira (https://proyecto-final-miso-202520-g2.atlassian.net/jira/software/c/projects/PFM2G2/boards/2/backlog). Los ASRs se encuentran con el prefijo ASR- y fueron detallados con los siguientes elementos, como fue indicado en la clase de la semana.
+
+
+Atributo de calidad | Estímulo | Respuesta y medida de respuesta |
+-- | -- | -- |
+
