@@ -1,0 +1,126 @@
+# Visión de Arquitectura – Grupo II
+
+## Problema de negocio a resolver
+
+MediSupply necesita unificar y digitalizar la operación de compras, inventarios, ventas y logística en 4 países para:
+
+- Anticipar la demanda y reducir pérdidas (vencimientos, cadena de frío, reprocesos).
+- Aumentar ventas y mejorar la experiencia de clientes institucionales con tiempos de respuesta y entrega exigentes.
+- Operar 7x24x365 con métricas estrictas de latencia, disponibilidad y escalabilidad.
+- Cumplir regulaciones sanitarias y tributarias multi-país.
+
+La solución debe ser una plataforma web y móvil con información en tiempo real, algoritmos de optimización (compras, rutas, recomendaciones) e integración con IoT (temperatura), sistemas regulatorios y plataformas de pago, diseñada para un entorno altamente exigente en **disponibilidad, rendimiento, seguridad y capacidad de evolución**.
+
+## Objetivos de los Stakeholders
+
+### Dirección General
+- Crecer mínimo un 10% anual en ingresos por 4 años.
+- Elevar satisfacción del cliente sobre el 90%.
+
+### Gerencia Comercial
+- Aumentar clientes activos en +5% anual.
+- Incrementar pedidos mensuales en +12% anual.
+- Procesar hasta 400 pedidos por minuto hasta por 1 hora.
+- Registro y activación de un cliente en < 1 minuto.
+- Consulta de inventario en ≤ 2 segundos (web y móvil).
+- Estado de pedido en ≤ 1 segundo.
+- Generación de informes por comercial, producto o zona.
+- Consulta historial de pedidos con entregas, devoluciones y cumplimiento.
+- Sugerencias de productos a ofrecer al cliente.
+- Consulta de ruta de visitas programada, con tiempos y optimización.
+- Registro de visitas y creación de pedidos en línea con inventario en tiempo real.
+- Notificación de fecha de entrega en ≤ 2 segundos.
+- Reducir pedidos rechazados en 30% en ≤ 2 años.
+
+### Gerencia de Logística y Operaciones
+- Entregas en < 24 horas a instituciones críticas.
+- Generación de rutas logísticas (20 camiones) en ≤ 5 segundos.
+- Rutas de entrega óptimas en ≤ 3 segundos.
+- Actualización del mapa y camiones en ≤ 500 ms.
+- Cumplimiento de orden de compra en ≤ 2 segundos.
+- Localización de producto en ≤ 1 segundo.
+- Reducir pérdidas por vencimiento en 60% en ≤ 2 años.
+
+### Gerencia de Experiencia Clientes
+- Superar 90% en satisfacción de clientes institucionales.
+
+### Clientes institucionales
+- Registro y carga inicial en < 1 segundo.
+- Respuesta a consultas de estado en < 1 segundo.
+- Interfaz intuitiva y multilenguaje.
+
+### Dirección de Sistemas y Tecnología
+- Operación 7x24x365 con acceso seguro multi-país.
+- Escalado automático, observabilidad y seguridad (MFA, cifrado, auditoría).
+- Mantenimientos sin afectar la operación.
+- Servicios críticos distribuidos en ≥ 2 zonas de disponibilidad por país/región.
+- Backups automatizados con pruebas de recuperación.
+
+### Dirección de Seguridad, Auditoría y Regulaciones
+- Control de acceso por roles.
+- Actualización legal/tributaria en ≤ 10 horas/hombre.
+- Registro detallado de transacciones y acciones.
+- Auditoría de operaciones sensibles.
+- Alertas automáticas por operaciones sospechosas (análisis ≤ 2 segundos).
+- Trazabilidad completa de cada producto.
+- Seguridad reforzada para instituciones públicas o de alto riesgo.
+- Segregación de datos por país y trazabilidad de cambios.
+
+## Riesgos identificados
+
+- **Plazo no negociable para prototipo**: 16 semanas (8 arquitectura + 8 desarrollo); cualquier retraso impacta financiamiento.
+- **Capacidad limitada**: 4 personas en arquitectura y 4 en desarrollo → requiere priorización estricta.
+- **Integración con sistemas regulatorios/tributarios**: FDA, EMA, INVIMA, DIGEMID, COFEPRIS; riesgo de incompatibilidad o cambios normativos.
+- **Calidad y consistencia de datos**: riesgo de pedidos erróneos, proyecciones imprecisas y rutas subóptimas.
+- **Pérdidas por fallos en cadena de frío**: riesgo millonario por productos deteriorados.
+- **Rendimiento en picos de demanda**: hasta 400 transacciones/minuto → riesgo de latencias altas o fallos.
+- **Alta exigencia de disponibilidad**: SLA ≥ 99.95%, despliegues sin downtime; cualquier falla impacta clientes clínicos.
+- **Cumplimiento de seguridad y privacidad**: vulnerabilidades → sanciones, pérdida de confianza, daño reputacional.
+- **Adopción por usuarios**: falta de capacitación o curva de aprendizaje elevada limita beneficios.
+- **Dependencia de terceros**: plataformas bancarias, geolocalización e IoT.
+
+## Restricciones
+
+### De negocio
+- Tiempo de entrega del prototipo: 16 semanas (8 arquitectura + 8 desarrollo).
+- Capacidad máxima: 4 personas en arquitectura y 4 en desarrollo.
+- Cumplimiento estricto de normativas sanitarias y regulatorias.
+
+### De tecnología
+
+#### Disponibilidad
+- SLA mensual ≥ 99.95%, tolerancia a fallos y **zero-downtime**.
+- Disponibilidad 7x24x365 sin ventanas de inactividad en procesos críticos.
+- Servicios críticos distribuidos en al menos 2 zonas de disponibilidad por país/región.
+
+#### Escalabilidad
+- 100 usuarios concurrentes por país.
+- 400 transacciones por minuto en campañas sanitarias/emergencias.
+- Auto-escalado en la nube y *sharding* geográfico en BD.
+- Integración obligatoria con móviles, IoT de temperatura, sistemas regulatorios y bancarios.
+
+#### Latencia
+- Consultas críticas en ≤ 2s.
+- Rutas en ≤ 3s (logística 20 camiones en ≤ 5s).
+- Registro cliente < 1 min.
+- Inventario ≤ 2s, estado de pedido ≤ 1s.
+- Notificación entrega ≤ 2s.
+- Actualización mapa/camiones ≤ 500 ms.
+- Cumplimiento de orden ≤ 2s.
+- Localización en bodega ≤ 1s.
+- Registro inicial de datos < 1s.
+- Consultas de estado < 1s.
+- Actualización legal/tributaria ≤ 10 horas/hombre.
+
+#### Seguridad
+- Consultas críticas ≤ 2s.
+- Backups automatizados con pruebas de recuperación.
+- Actualización legal/tributaria ≤ 10 horas/hombre.
+- Alertas automáticas por operaciones sospechosas (análisis ≤ 2s).
+
+## Entregables adicionales
+
+- Modelo de contexto  
+- Modelo de dominio  
+- Modelo de componentes  
+- Modelo de despliegue
