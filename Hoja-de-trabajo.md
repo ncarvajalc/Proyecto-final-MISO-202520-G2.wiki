@@ -10,8 +10,6 @@
 
 - Garantizar tiempos de entrega ≤ 24 horas para instituciones críticas y ≤ 48 horas para zonas intermedias, manteniendo un nivel de satisfacción del cliente institucional ≥ 90%, a partir del primer año de operación del nuevo sistema.
 
----
-
 ## Restricciones de negocio
 
 - **Tiempo de entrega del prototipo no negociable:** el sistema debe estar diseñado y desarrollado en un máximo de 16 semanas (8 semanas para arquitectura y 8 semanas para desarrollo) para cumplir con la presentación a inversionistas.
@@ -19,8 +17,6 @@
 - **Capacidad limitada de personal:** el equipo de arquitectura estará compuesto por un máximo de 4 personas y el equipo de desarrollo por un máximo de 4 personas, ambos dedicados solo durante su fase correspondiente de 8 semanas.
 
 - **Cumplimiento estricto de normativas sanitarias y regulatorias** aplicables en los países de operación, lo que puede condicionar flujos de trabajo y diseño de datos.
-
----
 
 ## Restricciones tecnológicas
 
@@ -59,8 +55,6 @@
 - Backups automatizados con pruebas regulares de recuperación.
 - Actualización de condiciones legales y tributarias de un producto en ≤ **10 horas/hombre**.
 - Alertas automáticas por operaciones sospechosas, con capacidad de análisis en ≤ **2 segundos**.
-
----
 
 ## Requisitos de calidad
 
