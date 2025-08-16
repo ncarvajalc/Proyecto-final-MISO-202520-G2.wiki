@@ -4,3 +4,4 @@
 - [Acta de constitución del proyecto](./acta-de-constitución-del-proyecto)
 - [Registro de reuniones](./registro-reuniones)
 - [Épicas, features e historias de usuario](./épicas-features-e-historias-de-usuario)
+- [Diagramas](diagramas)
