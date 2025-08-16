@@ -126,6 +126,7 @@ Cada integrante aportó su experiencia para dimensionar la complejidad, los ries
 
 Como resultado de este proceso, se consensuó un esfuerzo total de **110 puntos de historia**, que refleja tanto la complejidad técnica como el trabajo de coordinación requerido para entregar un prototipo funcional en el plazo de 8 semanas.
 
+Para ver las imágenes con mayor detalle , por favor click derecho, abrir imagen
 
 ## Modelo de Dominio
 
