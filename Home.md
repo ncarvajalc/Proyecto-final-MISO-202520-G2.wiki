@@ -15,3 +15,5 @@
 - [Documento de estrategia de pruebas](./documento-de-estrategia-de-pruebas)
 - [Visión de arquitectura](./vision-de-arquitectura)
 - [Diagramas](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/Driagramas)
+- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video](https://voicethread.com/myvoice/thread/31329318/177290703)
