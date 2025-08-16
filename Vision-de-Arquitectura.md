@@ -1,4 +1,4 @@
-# Visión de Arquitectura – Grupo II
+# Visión de Arquitectura
 
 ## Problema de negocio a resolver
 
