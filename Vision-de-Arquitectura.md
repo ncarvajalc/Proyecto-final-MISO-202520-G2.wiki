@@ -118,7 +118,14 @@ La solución debe ser una plataforma web y móvil con información en tiempo rea
 - Actualización legal/tributaria ≤ 10 horas/hombre.
 - Alertas automáticas por operaciones sospechosas (análisis ≤ 2s).
 
-## Esfuerzo Estimado
+## Esfuerzo estimado para construir la aplicación
+
+El proceso de estimación se llevó a cabo en sesiones de coordinación entre los integrantes del equipo. Durante estas reuniones, se revisaron las funcionalidades críticas definidas en el Backlog.  
+
+Cada equipo aportó su experiencia para dimensionar la complejidad, los riesgos y las dependencias de las distintas tareas. Se utilizó un enfoque iterativo, validando los supuestos con base en experiencias previas y ajustando las estimaciones según el impacto en la integración con sistemas externos, la criticidad de los flujos de negocio y los niveles de disponibilidad y seguridad exigidos.  
+
+Como resultado de este proceso, se consensuó un esfuerzo total de **110 puntos de historia**, que refleja tanto la complejidad técnica como el trabajo de coordinación requerido para entregar un prototipo funcional en el plazo de 16 semanas. Este valor permite establecer una línea base para la planificación y seguimiento del avance, asegurando que los equipos puedan priorizar funcionalidades críticas y mantener un ritmo sostenible de desarrollo.
+
 
 ## Modelo de Dominio
 
