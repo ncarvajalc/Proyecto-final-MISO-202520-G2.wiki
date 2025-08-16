@@ -119,6 +119,7 @@ La solución debe ser una plataforma web y móvil con información en tiempo rea
 - Alertas automáticas por operaciones sospechosas (análisis ≤ 2s).
 
 ### Modelo de Dominio
+
 <img width="1042" height="1079" alt="Modelo de dominio drawio" src="https://github.com/user-attachments/assets/869ddc71-308a-40ac-a879-6b6de3e57bdc" />
 
 ### Modelo de Componentes
