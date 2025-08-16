@@ -1,4 +1,4 @@
-# Hoja de Trabajo – Grupo II
+# Hoja de Trabajo
 
 ## Objetivos
 
