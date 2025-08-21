@@ -17,3 +17,14 @@
 - [Diagramas](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/Driagramas)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video](https://voicethread.com/myvoice/thread/31329318/177290703)
+
+### Semana 3
+
+### Semana 3
+
+- [Hoja de trabajo: escenarios de calidad](./hoja-de-trabajo-escenarios-calidad)
+- [Historias de usuario (funcionales y de arquitectura) con priorización](./historias-usuario-priorizadas)
+- [Documento de estrategia de pruebas (actualización)](./estrategia-pruebas-actualizacion)
+- [Definición de frameworks y ambientes](./frameworks-y-ambientes)
+- [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
+- [Video]() // TODO
