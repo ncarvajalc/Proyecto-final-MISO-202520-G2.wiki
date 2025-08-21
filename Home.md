@@ -20,8 +20,6 @@
 
 ### Semana 3
 
-### Semana 3
-
 - [Hoja de trabajo: escenarios de calidad](./hoja-de-trabajo-escenarios-calidad)
 - [Historias de usuario (funcionales y de arquitectura) con priorización](./historias-usuario-priorizadas)
 - [Documento de estrategia de pruebas (actualización)](./estrategia-pruebas-actualizacion)
