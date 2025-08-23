@@ -189,7 +189,6 @@ Los ASRs definidos requieren una arquitectura que balancee:
 
 ---
 
-*Documento generado para el Proyecto final MISO - 202520 - Grupo 2*
 
 ## Restricciones de negocio
 
