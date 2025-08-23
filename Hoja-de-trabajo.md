@@ -10,6 +10,52 @@
 
 - Garantizar tiempos de entrega ≤ 24 horas para instituciones críticas y ≤ 48 horas para zonas intermedias, manteniendo un nivel de satisfacción del cliente institucional ≥ 90%, a partir del primer año de operación del nuevo sistema.
 
+## Restricciones de negocio
+
+- **Tiempo de entrega del prototipo no negociable:** el sistema debe estar diseñado y desarrollado en un máximo de 16 semanas (8 semanas para arquitectura y 8 semanas para desarrollo) para cumplir con la presentación a inversionistas.
+
+- **Capacidad limitada de personal:** el equipo de arquitectura estará compuesto por un máximo de 4 personas y el equipo de desarrollo por un máximo de 4 personas, ambos dedicados solo durante su fase correspondiente de 8 semanas.
+
+- **Cumplimiento estricto de normativas sanitarias y regulatorias** aplicables en los países de operación, lo que puede condicionar flujos de trabajo y diseño de datos.
+
+## Restricciones tecnológicas
+
+### Disponibilidad
+
+- La solución (web, móvil, API y base de datos) debe operar con un **SLA mensual ≥ 99.95%**, con tolerancia a fallos y despliegues sin interrupciones (*zero-downtime*).
+- Disponibilidad **7x24x365** para todos los módulos administrativos, logísticos y de consulta, sin ventanas de inactividad programadas que afecten procesos críticos.
+- Los servicios críticos deben estar distribuidos en al menos **dos zonas de disponibilidad por país/región**.
+
+### Escalabilidad
+
+- El sistema debe soportar **100 usuarios concurrentes por país** y **picos de 400 transacciones por minuto** durante campañas sanitarias o emergencias.
+- Auto escalado horizontal en la nube y *sharding* geográfico en la base de datos para soportar proyecciones de aumento de SKUs y transacciones.
+- Integración obligatoria con sistemas externos ya definidos: módulos móviles, sensores IoT de temperatura, sistemas regulatorios nacionales y plataformas bancarias. 
+
+### Latencia
+
+- Consultas críticas deben resolverse en ≤ **2 segundos**.
+- Generación de rutas en ≤ **3 segundos**. 
+- Registro y activación de un nuevo cliente en menos de **1 minuto**.
+- Consulta de inventario con respuestas en ≤ **2 segundos**.
+- Estado de pedido por cliente institucional con respuesta ≤ **1 segundo**.
+- Cálculo de tiempo de entrega y notificación al vendedor en ≤ **2 segundos**.
+- Generación de rutas logísticas (hasta 20 camiones) en ≤ **5 segundos**.
+- Generación de rutas de entrega en ≤ **3 segundos**.
+- Actualización del mapa y cada camión refresco en ≤ **500 ms**.
+- Solución óptima de cumplimiento de orden de compra en ≤ **2 segundos**.
+- Localización de producto en bodega en ≤ **1 segundo**.
+- Registro y carga inicial de datos en < **1 segundo**.
+- Respuesta a consultas de estado en < **1 segundo**.
+- Actualización de condiciones legales y tributarias en ≤ **10 horas/hombre**.
+
+### Seguridad
+
+- Consultas críticas deben resolverse en ≤ **2 segundos**.
+- Backups automatizados con pruebas regulares de recuperación.
+- Actualización de condiciones legales y tributarias de un producto en ≤ **10 horas/hombre**.
+- Alertas automáticas por operaciones sospechosas, con capacidad de análisis en ≤ **2 segundos**.
+
 # Atributos de Calidad del Sistema (ASRs)
 
 ## Introducción
@@ -188,53 +234,6 @@ Los ASRs definidos requieren una arquitectura que balancee:
 | **HUP-021: Creación de pedido por cliente** | ASR-001, ASR-019 | Medio - Afecta disponibilidad |
 
 ---
-
-
-## Restricciones de negocio
-
-- **Tiempo de entrega del prototipo no negociable:** el sistema debe estar diseñado y desarrollado en un máximo de 16 semanas (8 semanas para arquitectura y 8 semanas para desarrollo) para cumplir con la presentación a inversionistas.
-
-- **Capacidad limitada de personal:** el equipo de arquitectura estará compuesto por un máximo de 4 personas y el equipo de desarrollo por un máximo de 4 personas, ambos dedicados solo durante su fase correspondiente de 8 semanas.
-
-- **Cumplimiento estricto de normativas sanitarias y regulatorias** aplicables en los países de operación, lo que puede condicionar flujos de trabajo y diseño de datos.
-
-## Restricciones tecnológicas
-
-### Disponibilidad
-
-- La solución (web, móvil, API y base de datos) debe operar con un **SLA mensual ≥ 99.95%**, con tolerancia a fallos y despliegues sin interrupciones (*zero-downtime*).
-- Disponibilidad **7x24x365** para todos los módulos administrativos, logísticos y de consulta, sin ventanas de inactividad programadas que afecten procesos críticos.
-- Los servicios críticos deben estar distribuidos en al menos **dos zonas de disponibilidad por país/región**.
-
-### Escalabilidad
-
-- El sistema debe soportar **100 usuarios concurrentes por país** y **picos de 400 transacciones por minuto** durante campañas sanitarias o emergencias.
-- Auto escalado horizontal en la nube y *sharding* geográfico en la base de datos para soportar proyecciones de aumento de SKUs y transacciones.
-- Integración obligatoria con sistemas externos ya definidos: módulos móviles, sensores IoT de temperatura, sistemas regulatorios nacionales y plataformas bancarias. 
-
-### Latencia
-
-- Consultas críticas deben resolverse en ≤ **2 segundos**.
-- Generación de rutas en ≤ **3 segundos**. 
-- Registro y activación de un nuevo cliente en menos de **1 minuto**.
-- Consulta de inventario con respuestas en ≤ **2 segundos**.
-- Estado de pedido por cliente institucional con respuesta ≤ **1 segundo**.
-- Cálculo de tiempo de entrega y notificación al vendedor en ≤ **2 segundos**.
-- Generación de rutas logísticas (hasta 20 camiones) en ≤ **5 segundos**.
-- Generación de rutas de entrega en ≤ **3 segundos**.
-- Actualización del mapa y cada camión refresco en ≤ **500 ms**.
-- Solución óptima de cumplimiento de orden de compra en ≤ **2 segundos**.
-- Localización de producto en bodega en ≤ **1 segundo**.
-- Registro y carga inicial de datos en < **1 segundo**.
-- Respuesta a consultas de estado en < **1 segundo**.
-- Actualización de condiciones legales y tributarias en ≤ **10 horas/hombre**.
-
-### Seguridad
-
-- Consultas críticas deben resolverse en ≤ **2 segundos**.
-- Backups automatizados con pruebas regulares de recuperación.
-- Actualización de condiciones legales y tributarias de un producto en ≤ **10 horas/hombre**.
-- Alertas automáticas por operaciones sospechosas, con capacidad de análisis en ≤ **2 segundos**.
 
 ## Requisitos de calidad priorizados
 
