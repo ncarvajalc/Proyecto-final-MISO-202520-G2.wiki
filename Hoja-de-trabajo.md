@@ -60,7 +60,7 @@
 
 ## Introducción
 
-Este documento describe los Atributos de Calidad del Sistema (Architecture Significant Requirements - ASRs) definidos para el proyecto de gestión de pedidos e inventario. Estos requisitos especifican las características no funcionales críticas que el sistema debe cumplir.
+Este documento describe los Atributos de Calidad del Sistema (Architecture Significant Requirements - ASRs) definidos para el proyecto de gestión de pedidos e inventario, en función de los atributos de calidad priorizados para la aplicación, que son **Disponibilidad** y **Seguridad**. Estos requisitos especifican las características no funcionales críticas que el sistema debe cumplir. 
 
 ---
 
@@ -234,25 +234,6 @@ Los ASRs definidos requieren una arquitectura que balancee:
 | **HUP-021: Creación de pedido por cliente** | ASR-001, ASR-019 | Medio - Afecta disponibilidad |
 
 ---
-
-## Requisitos de calidad priorizados
-
-### Disponibilidad
-
-La solución tecnológica de MediSupply debe estar siempre disponible, ya que la operación de la compañía no puede detenerse sin generar consecuencias graves para hospitales, clínicas y pacientes.  
-
-Esto implica que, si una parte de la infraestructura falla (por ejemplo, un centro de datos o un servidor), el sistema debe seguir funcionando gracias a mecanismos de redundancia y tolerancia a fallos.  
-De esta forma se asegura que la creación y consulta de pedidos —el corazón del negocio— nunca se interrumpan.
-
-### Seguridad
-
-La información que gestiona MediSupply es altamente sensible: incluye datos de instituciones de salud, medicamentos controlados y condiciones logísticas críticas (como la temperatura de vacunas).  
-Por lo tanto, el sistema debe proteger estos datos en todo momento.
-
-Esto significa aplicar medidas para que únicamente las personas autorizadas puedan acceder a la plataforma y a la información que les corresponde, evitando accesos indebidos.  
-También implica contar con registros de todas las operaciones realizadas, de manera que cualquier actividad sospechosa se pueda detectar rápidamente.
-
-En términos prácticos, esto asegura la confianza de los clientes institucionales, el cumplimiento de las regulaciones sanitarias internacionales y la protección de la reputación de la empresa.
 
 ## Backlog de arquitectura
 
