@@ -22,7 +22,7 @@
 
 - [Hoja de trabajo: escenarios de calidad](./hoja-de-trabajo-escenarios-calidad)
 - [Historias de usuario (funcionales y de arquitectura) con priorización](./historias-usuario-priorizadas)
-- [Documento de estrategia de pruebas (actualización)](./estrategia-pruebas-actualizacion)
+- [Documento de estrategia de pruebas (actualización)](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/Estrategia-pruebas-(actualizaci%C3%B3n))
 - [Definición de frameworks y ambientes](./frameworks-y-ambientes)
 - [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
 - [Video]() // TODO
