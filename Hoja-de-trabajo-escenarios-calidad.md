@@ -1,4 +1,4 @@
-# Hoja de trabajo: escenarios calidad
+# Disponibilidad y seguridad
 
 ## ASR-001: Disponibilidad 99.95% en Pedidos e Inventario
 
