@@ -1,4 +1,4 @@
-# Disponibilidad y seguridad
+# Atributos priorizados: Disponibilidad y seguridad
 
 ## ASR-001: Disponibilidad 99.95% en Pedidos e Inventario
 
