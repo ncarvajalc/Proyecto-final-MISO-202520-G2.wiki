@@ -134,11 +134,13 @@ Para ver las imágenes con mayor detalle , por favor click derecho, abrir imagen
 
 ## Modelo de Componentes
 
-<img width="1790" height="571" alt="ModeloComponentes" src="https://github.com/user-attachments/assets/2e854d31-5eba-4526-a032-c8a7abf93dd9" />
+<img width="1789" height="672" alt="modelo componentes drawio" src="https://github.com/user-attachments/assets/183c7344-875a-4b4c-9835-b868f9419135" />
+
 
 ## Modelo de Despliegue
 
-<img width="1245" height="1883" alt="DiagranaDespliegue3 drawio" src="https://github.com/user-attachments/assets/2dc71a32-2c3d-4314-85cb-a31d53b4351e" /> 
+<img width="1297" height="2102" alt="modeloDespliegueSemana3 drawio" src="https://github.com/user-attachments/assets/cb70a2c1-cf06-43f1-b125-dc83009c73de" />
+
 
 ## Modelo contexto 
 
