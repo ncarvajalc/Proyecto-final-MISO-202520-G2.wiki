@@ -1,3 +1,3 @@
 A continuación presentamos la estrategia de pruebas:
 
-[Estrategia de Pruebas V2.pdf](https://github.com/user-attachments/files/21959627/Estrategia.de.Pruebas.V2.pdf)
+[Estrategia de Pruebas V2.pdf](https://github.com/user-attachments/files/21959663/Estrategia.de.Pruebas.V2.pdf)
