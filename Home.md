@@ -29,7 +29,7 @@
 
 ### Semana 4 (Actualmente en trabajo)
 
-- [Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento]()
-- [Estrategia refinada de pruebas - Semana 4]()
+- [Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento](./modelos-arquitectura-patrones-experimento-sem4)
+- [Estrategia refinada de pruebas - Semana 4](./estrategia-pruebas-refinada-sem4)
 - [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 4]()
+- [Video Semana 4](./video-sem4)
