@@ -1,5 +1,3 @@
-# Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento
-
 ## Modelos de Arquitectura
 
 ### Vista de Componentes (o Funcional)
