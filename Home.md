@@ -25,11 +25,11 @@
 - [Documento de estrategia de pruebas (actualización)](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/Estrategia-pruebas-(actualizaci%C3%B3n))
 - [Definición de frameworks y ambientes](./frameworks-y-ambientes)
 - [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video]() // TODO
+- [Video](https://voicethread.com/myvoice/thread/31469649/178009224)
 
 ### Semana 4 (Actualmente en trabajo)
 
 - [Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento)
-- [Estrategia refinada de pruebas - Semana 4](./estrategia-pruebas-refinada-sem4)
+- [Estrategia refinada de pruebas - Semana 4](./estrategia-pruebas-refinada-semana-4)
 - [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 4](./video-sem4)
+- [Video Semana 4]() // TODO
