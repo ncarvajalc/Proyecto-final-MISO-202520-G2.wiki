@@ -27,7 +27,7 @@ El Load Balancing es una táctica de disponibilidad que distribuye las solicitud
 - **Mantenimiento sin interrupciones**: Permite actualizar servidores individualmente
 
 ### Justificación
-Essential para sistemas con alta demanda donde una sola instancia no puede manejar todo el tráfico. Mejora significativamente la tolerancia a fallos y la capacidad de respuesta del sistema.
+Esencial para sistemas con alta demanda donde una sola instancia no puede manejar todo el tráfico. Mejora significativamente la tolerancia a fallos y la capacidad de respuesta del sistema.
 
 ---
 
