@@ -113,5 +113,8 @@ Se determinó que se realizarían 2 experimentos. Uno por cada atributo prioriza
 
 ### Experimento disponibilidad
 
-- TODO
+-[EA-002.pdf](https://github.com/user-attachments/files/22016671/EA-002.pdf)
+
+
+ 
 
