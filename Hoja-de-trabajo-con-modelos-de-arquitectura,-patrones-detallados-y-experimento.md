@@ -117,4 +117,13 @@ van los los estilos y tácticas y asociaciones con los patrones de diseño
 
 ## Diseño del Experimento
 
+Se determinó que se realizarían 2 experimentos. Uno por cada atributo priorizado: seguridad y disponibilidad. A continuación se encuentran los artefactos que detallan el diseño de cada uno de los experimentos:
+
+### Experimento seguridad
+
+- [EA-001.pdf](https://github.com/user-attachments/files/22015995/EA-001.pdf)
+
+### Experimento disponibilidad
+
+- TODO
 
