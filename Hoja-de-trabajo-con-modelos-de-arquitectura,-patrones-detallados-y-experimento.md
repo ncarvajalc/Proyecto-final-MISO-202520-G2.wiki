@@ -1,30 +1,18 @@
 ## Modelos de Arquitectura
 
 ### Vista de Componentes (o Funcional)
-<img width="1789" height="772" alt="modelo componentes-2 drawio" src="https://github.com/user-attachments/assets/e79c8900-5724-4e8b-b049-6a1851445cc2" />
-# Mecanismo de Heartbeat en el Frontend
+<img width="1705" height="772" alt="modelo componentes-2 drawio-2" src="https://github.com/user-attachments/assets/dc491005-d981-42d0-a6aa-0270efa044e5" />
 
-Un mecanismo de **"heartbeat"** en el frontend es esencial para el proyecto **MediSupply**, principalmente por las siguientes razones:
+# Mecanismo de Monitoreo en el gateway
+
+Un mecanismo de **"Monitoreo"** en el Gateway es esencial para el proyecto **MediSupply**, principalmente por las siguientes razones:
 
 ## 1. Alta Disponibilidad 
 Es crucial para que toda la solución (aplicativo web, API, base de datos y aplicación móvil) alcance una **disponibilidad mensual ≥ 99.95%**.  
-Un *heartbeat* permite la **detección temprana de fallas**, facilitando la redirección del tráfico a instancias funcionales y asegurando la continuidad operativa.
-
-## 2. Detección y Monitoreo de Fallas
-El frontend puede actuar como un **componente monitor** para:
-- **Validar el estado de salud de los microservicios** del backend.  
-- **Evaluar periódicamente** su funcionamiento.  
-
-Esto es clave para la **tolerancia a fallos** y la **resiliencia ante caídas parciales** de módulos críticos.  
-Por ejemplo: si una bodega específica está inactiva, el sistema puede detectarlo y reaccionar a tiempo.
+Un *Monitor* permite la **detección temprana de fallas**, facilitando la redirección del tráfico a instancias funcionales y asegurando la continuidad operativa.
 
 
-Un *heartbeat* ayuda a verificar que el backend está respondiendo dentro de los tiempos requeridos para cumplir estas estrictas latencias.
 
-## 4. Visibilidad del Estado del Sistema y Prevención de Errores
-El *heartbeat* proporciona **retroalimentación** al usuario sobre el estado del sistema, alineándose con principios de usabilidad como:
-- **Visibilidad del estado del sistema**.  
-- **Prevención de errores**.  
 
 Si el backend no está disponible, el frontend puede informarlo proactivamente, evitando que el usuario intente acciones que fracasarán.
 
