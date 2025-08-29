@@ -33,7 +33,11 @@ Casi podemos decir que proveedores y productos podrían funcionar en dos esquema
 
 //TODO: incluir grafico aquí
 
-#### 5. Logística e inventario (Francisco Semana 5)
+#### 5. Gestión comercial de campo (Javier Semana 5)
+
+//TODO: incluir grafico aquí
+
+#### 6.Transparencia de clientes institucionales (Francisco Semana 5)
 
 //TODO: incluir grafico aquí
 
