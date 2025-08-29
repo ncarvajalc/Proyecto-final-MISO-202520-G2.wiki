@@ -105,7 +105,9 @@ Estas tres tácticas trabajan en conjunto para crear un sistema robusto:
 
 ## Patrones Detallados
 
-van los los estilos y tácticas y asociaciones con los patrones de diseño
+van los los estilos y tácticas y asociaciones con los patrones de diseño.
+
+//TODO: Se hará mas detalles de este punto en la semana 5 una vez se tengan definidos todos los diagramas.
 
 ---
 
