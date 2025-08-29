@@ -17,6 +17,11 @@ Un *Monitor* permite la **detección temprana de fallas**, facilitando la redire
 Si el backend no está disponible, el frontend puede informarlo proactivamente, evitando que el usuario intente acciones que fracasarán.
 
 ### Vista de Información (Modelo de Datos)
+Las vistas de información se han separado por las epicas mecionadas:
+#### Compras y proveedores
+Casi podemos decir que proveedores podrían funcionar en dos esquemas separados y juntos, lo que nos ayuda a tomar decisiones, si tener dos microservicios o 1.
+
+![informacion_compras_proveedores](https://github.com/user-attachments/assets/3e2a9fe8-7be4-4611-8c87-a70b4dcd7193)
 
 ### Vista de Despliegue
 <img width="1297" height="2102" alt="modeloDespliegueSemana3 drawio" src="https://github.com/user-attachments/assets/a1ebb814-31b0-44f9-b610-fb260c8155e0" />
