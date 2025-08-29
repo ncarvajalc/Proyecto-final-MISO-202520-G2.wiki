@@ -15,10 +15,14 @@ Si el backend no está disponible, el frontend puede informarlo proactivamente, 
 
 ### Vista de Información (Modelo de Datos)
 Las vistas de información se han separado por las épicas del proyecto priorizadas:
-#### Compras y proveedores
+#### 1. Compras y proveedores
 Casi podemos decir que proveedores y productos podrían funcionar en dos esquemas separados o juntos, lo que nos ayuda a tomar decisiones, si tener dos microservicios o uno según la necesidad y el presupuesto.
 
 ![informacion_compras_proveedores](https://github.com/user-attachments/assets/3e2a9fe8-7be4-4611-8c87-a70b4dcd7193)
+
+#### 2. Logística e inventario
+
+//TODO: incluir grafico aqui
 
 ### Vista de Despliegue
 <img width="1297" height="2102" alt="modeloDespliegueSemana3 drawio" src="https://github.com/user-attachments/assets/a1ebb814-31b0-44f9-b610-fb260c8155e0" />
