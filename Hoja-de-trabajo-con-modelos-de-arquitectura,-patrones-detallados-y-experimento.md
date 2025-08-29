@@ -19,7 +19,7 @@ Si el backend no está disponible, el frontend puede informarlo proactivamente, 
 ### Vista de Información (Modelo de Datos)
 Las vistas de información se han separado por las epicas mecionadas:
 #### Compras y proveedores
-Casi podemos decir que proveedores podrían funcionar en dos esquemas separados y juntos, lo que nos ayuda a tomar decisiones, si tener dos microservicios o 1.
+Casi podemos decir que proveedores podrían funcionar en dos esquemas separados y juntos, lo que nos ayuda a tomar decisiones, si tener dos microservicios o uno.
 
 ![informacion_compras_proveedores](https://github.com/user-attachments/assets/3e2a9fe8-7be4-4611-8c87-a70b4dcd7193)
 
