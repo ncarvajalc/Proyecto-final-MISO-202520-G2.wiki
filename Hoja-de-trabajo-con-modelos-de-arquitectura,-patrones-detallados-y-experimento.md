@@ -11,13 +11,10 @@ Un mecanismo de **"Monitoreo"** en el Gateway es esencial para el proyecto **Med
 Es crucial para que toda la solución (aplicativo web, API, base de datos y aplicación móvil) alcance una **disponibilidad mensual ≥ 99.95%**.  
 Un *Monitor* permite la **detección temprana de fallas**, facilitando la redirección del tráfico a instancias funcionales y asegurando la continuidad operativa.
 
-
-
-
 Si el backend no está disponible, el frontend puede informarlo proactivamente, evitando que el usuario intente acciones que fracasarán.
 
 ### Vista de Información (Modelo de Datos)
-Las vistas de información se han separado por las épicas mencionadas:
+Las vistas de información se han separado por las épicas del proyecto priorizadas:
 #### Compras y proveedores
 Casi podemos decir que proveedores podrían funcionar en dos esquemas separados y juntos, lo que nos ayuda a tomar decisiones, si tener dos microservicios o uno.
 
