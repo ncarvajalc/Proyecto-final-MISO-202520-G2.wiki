@@ -3,11 +3,11 @@
 ### Vista de Componentes (o Funcional)
 <img width="1705" height="772" alt="modelo componentes-2 drawio-2" src="https://github.com/user-attachments/assets/dc491005-d981-42d0-a6aa-0270efa044e5" />
 
-# Mecanismo de Monitoreo en el gateway
+#### Mecanismo de Monitoreo en el gateway
 
 Un mecanismo de **"Monitoreo"** en el Gateway es esencial para el proyecto **MediSupply**, principalmente por las siguientes razones:
 
-## 1. Alta Disponibilidad 
+##### 1. Alta Disponibilidad 
 Es crucial para que toda la solución (aplicativo web, API, base de datos y aplicación móvil) alcance una **disponibilidad mensual ≥ 99.95%**.  
 Un *Monitor* permite la **detección temprana de fallas**, facilitando la redirección del tráfico a instancias funcionales y asegurando la continuidad operativa.
 
@@ -17,7 +17,7 @@ Un *Monitor* permite la **detección temprana de fallas**, facilitando la redire
 Si el backend no está disponible, el frontend puede informarlo proactivamente, evitando que el usuario intente acciones que fracasarán.
 
 ### Vista de Información (Modelo de Datos)
-Las vistas de información se han separado por las epicas mecionadas:
+Las vistas de información se han separado por las épicas mencionadas:
 #### Compras y proveedores
 Casi podemos decir que proveedores podrían funcionar en dos esquemas separados y juntos, lo que nos ayuda a tomar decisiones, si tener dos microservicios o uno.
 
@@ -26,11 +26,11 @@ Casi podemos decir que proveedores podrían funcionar en dos esquemas separados 
 ### Vista de Despliegue
 <img width="1297" height="2102" alt="modeloDespliegueSemana3 drawio" src="https://github.com/user-attachments/assets/a1ebb814-31b0-44f9-b610-fb260c8155e0" />
 
-# Tácticas de Arquitectura 
+#### Tácticas de Arquitectura 
 
-## 1. Load Balancing (Balanceador de Carga)
+##### 1. Load Balancing (Balanceador de Carga)
 
-### Descripción
+###### Descripción
 El Load Balancing es una táctica de disponibilidad que distribuye las solicitudes entrantes entre múltiples instancias de servidores o servicios para evitar que una sola instancia se sobrecargue.
 
 
@@ -39,20 +39,20 @@ El Load Balancing es una táctica de disponibilidad que distribuye las solicitud
   - Load Balancer interno para servicios backend
   - Distribución entre múltiples instancias de servidores web
 
-### Beneficios
+###### Beneficios
 - **Alta disponibilidad**: Si un servidor falla, el tráfico se redirige automáticamente a servidores sanos
 - **Escalabilidad horizontal**: Permite agregar más servidores para manejar mayor carga
 - **Mejor rendimiento**: Distribuye la carga evitando cuellos de botella
 - **Mantenimiento sin interrupciones**: Permite actualizar servidores individualmente
 
-### Justificación
+###### Justificación
 Esencial para sistemas con alta demanda donde una sola instancia no puede manejar todo el tráfico. Mejora significativamente la tolerancia a fallos y la capacidad de respuesta del sistema.
 
 ---
 
-## 3. Caching Estratificado
+##### 2. Caching Estratificado
 
-### Descripción
+###### Descripción
 El Caching es una táctica de rendimiento que almacena temporalmente datos frecuentemente accedidos en ubicaciones de acceso rápido para reducir la latencia y la carga en los sistemas backend.
 
 
@@ -60,20 +60,20 @@ El Caching es una táctica de rendimiento que almacena temporalmente datos frecu
 - **Cache de Almacenamiento**: En la capa de datos para reducir accesos a la base de datos
 - **Cache Distribuido**: Implementado como componente independiente (Redis Cache/Sesiones Cache)
 
-### Beneficios
+###### Beneficios
 - **Reducción de latencia**: Acceso ultra-rápido a datos frecuentemente solicitados
 - **Menor carga en BD**: Reduce las consultas directas a la base de datos principal
 - **Mejor experiencia de usuario**: Respuestas más rápidas en la aplicación
 - **Escalabilidad mejorada**: Permite manejar más usuarios concurrentes
 
-### Justificación
+###### Justificación
 Crítico para aplicaciones con patrones de acceso repetitivos. El caching estratificado en múltiples niveles maximiza el rendimiento al capturar diferentes tipos de datos en las ubicaciones más apropiadas.
 
 ---
 
-## 4. Database Replication
+##### 3. Database Replication
 
-### Descripción
+###### Descripción
 La Database Replication es una táctica de disponibilidad y rendimiento que mantiene copias sincronizadas de los datos en múltiples servidores de base de datos.
 
 
@@ -81,18 +81,18 @@ La Database Replication es una táctica de disponibilidad y rendimiento que mant
 - **Base de Datos Réplica**: PostgreSQL Server configurado para replicación
 - **Configuración**: Réplica de solo lectura para distribución de carga
 
-### Beneficios
+###### Beneficios
 - **Alta disponibilidad**: Si la BD principal falla, la réplica puede asumir el rol primario
 - **Distribución de carga de lectura**: Las consultas de lectura se pueden dirigir a la réplica
 - **Backup en tiempo real**: La réplica sirve como respaldo actualizado constantemente
 - **Mejora en rendimiento**: Separación de operaciones de lectura y escritura
 
-### Justificación
+###### Justificación
 Fundamental para sistemas críticos que no pueden permitirse tiempo de inactividad. La replicación asegura continuidad del negocio y mejora el rendimiento al distribuir las operaciones de base de datos entre múltiples servidores.
 
 ---
 
-## Sinergia entre las Tácticas
+##### Sinergia entre las Tácticas
 
 Estas tres tácticas trabajan en conjunto para crear un sistema robusto:
 
