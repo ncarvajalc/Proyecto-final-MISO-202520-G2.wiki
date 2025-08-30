@@ -22,7 +22,7 @@ Casi podemos decir que proveedores y productos podrían funcionar en dos esquema
 
 #### 2. Logística e inventario
 
-//TODO: incluir grafico aquí (Francisco)
+<img width="1445" height="684" alt="Informacion logistica" src="https://github.com/user-attachments/assets/4aea713a-354f-4658-a609-85443b221ac6" />
 
 #### 3. Fuerza de Ventas
 
