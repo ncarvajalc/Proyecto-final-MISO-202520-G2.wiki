@@ -120,14 +120,6 @@ Estas tres tácticas trabajan en conjunto para crear un sistema robusto:
 
 ---
 
-## Patrones Detallados
-
-van los los estilos y tácticas y asociaciones con los patrones de diseño.
-
-//TODO: Se hará mas detalles de este punto en la semana 5 una vez se tengan definidos todos los diagramas.
-
----
-
 ## Diseño del Experimento
 
 Se determinó que se realizarían 2 experimentos. Uno por cada atributo priorizado: seguridad y disponibilidad. A continuación se encuentran los artefactos que detallan el diseño de cada uno de los experimentos:
