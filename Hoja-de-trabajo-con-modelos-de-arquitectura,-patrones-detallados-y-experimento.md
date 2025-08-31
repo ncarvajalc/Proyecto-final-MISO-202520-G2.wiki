@@ -29,18 +29,6 @@ Casi podemos decir que proveedores y productos podrían funcionar en dos esquema
 ![informacion_fuerza_ventas](https://github.com/user-attachments/assets/6f765ce0-c426-4655-a81a-3bb5350983ba)
 
 
-#### 4. Seguridad y auditoria (Javier Semana 5)
-
-//TODO: incluir grafico aquí
-
-#### 5. Gestión comercial de campo (Javier Semana 5)
-
-//TODO: incluir grafico aquí
-
-#### 6.Transparencia de clientes institucionales (Francisco Semana 5)
-
-//TODO: incluir grafico aquí
-
 ### Vista de Despliegue
 <img width="1297" height="2102" alt="modeloDespliegueSemana3 drawio" src="https://github.com/user-attachments/assets/a1ebb814-31b0-44f9-b610-fb260c8155e0" />
 
