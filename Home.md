@@ -37,6 +37,6 @@
 ### Semana 5 (Actualmente en trabajo)
 
 - [Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento-detallado)
-- [Estrategia refinada de pruebas - Semana 4](./estrategia-pruebas-refinada-semana-5)
+- [Estrategia refinada de pruebas - Semana 5](./estrategia-pruebas-refinada-semana-5)
 - [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 5]() // TODO
