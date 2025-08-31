@@ -13,7 +13,7 @@ Un *Monitor* permite la **detección temprana de fallas**, facilitando la redire
 
 Si el backend no está disponible, el frontend puede informarlo proactivamente, evitando que el usuario intente acciones que fracasarán.
 
-Diagrama de Componentes
+### Diagrama de Componentes
 
 <img width="100%" alt="diagrama de componentes v1" src="https://github.com/user-attachments/assets/c332abc7-8a75-4007-a520-a9dc6bb45eaf" />
 
