@@ -29,13 +29,13 @@ Casi podemos decir que proveedores y productos podrían funcionar en dos esquema
 ![informacion_fuerza_ventas](https://github.com/user-attachments/assets/6f765ce0-c426-4655-a81a-3bb5350983ba)
 
 
-#### 4. Seguridad y auditoria (Javier Semana 5)
+#### 4. Seguridad y auditoria
 
-//TODO: incluir grafico aquí
+![informacion_seguridad_auditoria](https://github.com/user-attachments/assets/b282591a-2992-43d2-b948-50a42b70f19a)
 
-#### 5. Gestión comercial de campo (Javier Semana 5)
+#### 5. Gestión comercial de campo
 
-//TODO: incluir grafico aquí
+![informacion_gestion_comercial_campo](https://github.com/user-attachments/assets/959148ed-ab21-4c25-9b69-559b1e14a831)
 
 #### 6.Transparencia de clientes institucionales (Francisco Semana 5)
 
