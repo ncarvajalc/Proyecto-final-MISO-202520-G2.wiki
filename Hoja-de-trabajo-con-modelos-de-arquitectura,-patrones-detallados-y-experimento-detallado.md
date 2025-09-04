@@ -19,24 +19,86 @@ Las vistas de información se han separado por las épicas del proyecto prioriza
 
 ![informacion_compras_proveedores](https://github.com/user-attachments/assets/3e2a9fe8-7be4-4611-8c87-a70b4dcd7193)
 
+---
+---
+
 #### 2. Logística e inventario
 
 <img width="1445" height="684" alt="Informacion logistica" src="https://github.com/user-attachments/assets/4aea713a-354f-4658-a609-85443b221ac6" />
+
+---
+---
 
 #### 3. Fuerza de Ventas
 
 ![informacion_fuerza_ventas](https://github.com/user-attachments/assets/6f765ce0-c426-4655-a81a-3bb5350983ba)
 
+---
+---
 
 #### 4. Seguridad y auditoria
 
 ![informacion_seguridad_auditoria](https://github.com/user-attachments/assets/b282591a-2992-43d2-b948-50a42b70f19a)
 
+Este diagrama de datos servirá como base para un experimento centrado en la consulta de reportes y la verificación para el atributo de seguridad. El flujo se expande en los siguientes pasos:
+
+**Inicio del Experimento y Verificación de Permisos**
+
+* Un usuario intenta acceder a un reporte del sistema.
+
+* Antes de conceder el acceso, se ejecuta una verificación para confirmar que el usuario que inició la sesión tiene los permisos requeridos.
+
+* Si el usuario no tiene los permisos, el acceso al reporte es denegado.
+
+**Consulta de Reporte de Pedidos**
+
+Una vez que los permisos son validados, el sistema permite al usuario acceder al reporte.
+
+El reporte utilizará los datos de las tablas Customer y Order para generar información relevante.
+
+**Generación de la Información**
+
+El reporte presenta los resultados, permitiendo al usuario ver el historial de pedidos de un cliente, el monto total gastado, etc.
+
+---
+
 ![usuario_password](https://github.com/user-attachments/assets/ec3dd997-b53b-4503-8594-97dace77f01d)
+
+El flujo completo, incluyendo el proceso de inicio de sesión y validación, sería el siguiente:
+
+###### Creación de Permisos:
+Se definen las acciones específicas que se pueden realizar en el sistema (ej., crear_documento, editar_perfil, eliminar_usuario).
+
+###### Definición de Perfiles:
+Se crean perfiles que agrupan los permisos. Por ejemplo, el perfil administrador podría tener permisos para crear_documento, editar_perfil, y eliminar_usuario.
+
+###### Asignación a Usuarios:
+Al crear un usuario, se le asigna uno de los perfiles definidos.
+
+###### Paso Adicional: El Proceso de Logueo
+* Validación y Autenticación:
+
+Un usuario intenta iniciar sesión proporcionando su username y password_hash.
+
+El sistema valida que el usuario exista en la tabla user y que la contraseña sea correcta.
+
+Si la autenticación es exitosa, el sistema obtiene el profile_id del usuario.
+
+A través del profile_id, el sistema consulta la tabla profile_permission para obtener todos los permisos asociados a ese perfil.
+
+* Autorización:
+
+Una vez que el usuario ha iniciado sesión, el sistema utiliza los permisos obtenidos para determinar qué acciones puede realizar. Por ejemplo, si el usuario tiene asignado el perfil editor, el sistema le permitirá crear y editar documentos, pero no eliminar usuarios.
+
+---
+---
 
 #### 5. Gestión comercial de campo
 
 ![informacion_gestion_comercial_campo](https://github.com/user-attachments/assets/959148ed-ab21-4c25-9b69-559b1e14a831)
+
+---
+---
 
 #### 6.Transparencia de clientes institucionales (Francisco Semana 5)
 
