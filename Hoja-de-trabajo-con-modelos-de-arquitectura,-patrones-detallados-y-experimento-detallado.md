@@ -33,6 +33,8 @@ Casi podemos decir que proveedores y productos podrían funcionar en dos esquema
 
 ![informacion_seguridad_auditoria](https://github.com/user-attachments/assets/b282591a-2992-43d2-b948-50a42b70f19a)
 
+![usuario_password](https://github.com/user-attachments/assets/ec3dd997-b53b-4503-8594-97dace77f01d)
+
 #### 5. Gestión comercial de campo
 
 ![informacion_gestion_comercial_campo](https://github.com/user-attachments/assets/959148ed-ab21-4c25-9b69-559b1e14a831)
