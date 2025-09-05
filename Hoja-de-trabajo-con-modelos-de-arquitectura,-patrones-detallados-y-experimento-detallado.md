@@ -114,7 +114,7 @@ El reporte presenta los resultados, permitiendo al usuario ver el historial de p
 El flujo completo, incluyendo el proceso de inicio de sesión y validación, sería el siguiente:
 
 ###### Creación de Permisos:
-Se definen las acciones específicas que se pueden realizar en el sistema (ej., crear_documento, editar_perfil, eliminar_usuario).
+Se definen las acciones específicas que se pueden realizar en el sistema teniendo en cuenta las relaciones entre usuarios y sus permisos.
 
 ###### Definición de Perfiles:
 Se crean perfiles que agrupan los permisos. Por ejemplo, el perfil administrador podría tener permisos para crear_documento, editar_perfil, y eliminar_usuario.
