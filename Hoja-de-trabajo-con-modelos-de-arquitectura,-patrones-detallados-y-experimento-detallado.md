@@ -19,6 +19,38 @@ Las vistas de información se han separado por las épicas del proyecto prioriza
 
 ![informacion_compras_proveedores](https://github.com/user-attachments/assets/3e2a9fe8-7be4-4611-8c87-a70b4dcd7193)
 
+##### Flujo de Gestión de Proveedores
+
+Un usuario o proceso puede iniciar la carga de un archivo que contiene información de proveedores. Este archivo se registra en la tabla UploadFileSupplier, que almacena detalles como el nombre del archivo, su ruta y el estado de la carga.
+
+* El sistema procesa el archivo fila por fila, validando los datos de cada proveedor.
+
+* Por cada fila procesada, se genera un registro en la tabla UploadLogSupplier. Este registro captura el estado del procesamiento (row_status), cualquier mensaje de error (error_message) y las referencias a las tablas UploadFileSupplier y Supplier.
+
+* Si una fila es válida, se crea o actualiza un registro en la tabla Supplier con la información del proveedor.
+
+* Paralelamente, la información de certificaciones relacionada se almacena en la tabla certification, vinculada al proveedor correspondiente a través de la clave foránea supplier_id.
+
+* El estado del archivo completo se actualiza en UploadFileSupplier una vez que todas las filas han sido procesadas.
+
+* También se tendrá activa la posibilidad de poder cargar un registro de proveedor individual.
+
+##### Flujo de Gestión de Productos
+
+Existe un proceso para la carga de archivos que contienen información de productos:
+
+* Un archivo de productos se carga y registra en la tabla UploadFileProduct, almacenando su nombre, ruta y estado.
+
+* El sistema procesa el archivo, y por cada fila, se crea un registro en la tabla UploadLogProduct. Este registro documenta el resultado del procesamiento, incluyendo el estado, mensajes de error y las referencias a las tablas UploadFileProduct y Product.
+
+* Si los datos de una fila son válidos, se crea o actualiza un registro en la tabla Product.
+
+* La información complementaria, como las especificaciones técnicas, se almacena en las tablas Technical_Sheet y Specification. Ambas tablas están vinculadas a la tabla Product a través de la clave foránea product_id.
+
+* Una vez que el procesamiento del archivo ha finalizado, se actualiza el estado en UploadFileProduct.
+
+* También se tendrá activa la posibilidad de poder cargar un registro de un producto individual.
+
 ---
 ---
 
@@ -32,6 +64,21 @@ Las vistas de información se han separado por las épicas del proyecto prioriza
 #### 3. Fuerza de Ventas
 
 ![informacion_fuerza_ventas](https://github.com/user-attachments/assets/6f765ce0-c426-4655-a81a-3bb5350983ba)
+
+Para gestionar la fuerza de ventas, los territorios, los objetivos y las ventas. A continuación, se presenta un flujo general de las capacidades que el sistema podría ofrecer.
+
+1. Gestión de Vendedores y Territorios
+El sistema permite administrar a los vendedores y asignarles territorios de venta. Cada vendedor puede tener asignado uno o más territorios, y cada asignación tiene un período de vigencia definido por una fecha de inicio y una de fin. Esto facilita el control y la reestructuración de las áreas de venta a lo largo del tiempo.
+
+1. Establecimiento de Objetivos de Venta
+Se pueden crear planes de venta que contienen objetivos específicos para los vendedores. Un plan de venta define un marco temporal, mientras que los objetivos se vinculan a un vendedor en particular dentro de ese plan. Esto permite establecer metas claras y medibles para cada miembro del equipo de ventas.
+
+1. Registro de Ventas
+El sistema puede registrar las ventas realizadas. Cada venta está vinculada a un vendedor específico, lo que permite atribuir las transacciones directamente a quien las realizó. Este registro es fundamental para el seguimiento del desempeño y el cálculo de comisiones.
+
+1. Análisis y Reportes
+A partir de la información almacenada, el sistema puede generar reportes y análisis. Es posible monitorear el progreso de los vendedores hacia sus objetivos, evaluar el rendimiento de los territorios, y analizar las ventas realizadas en períodos específicos. La combinación de estos datos proporciona una visión completa del desempeño del equipo de ventas y la eficacia de las estrategias implementadas.
+
 
 ---
 ---
@@ -96,6 +143,8 @@ Una vez que el usuario ha iniciado sesión, el sistema utiliza los permisos obte
 #### 5. Gestión comercial de campo
 
 ![informacion_gestion_comercial_campo](https://github.com/user-attachments/assets/959148ed-ab21-4c25-9b69-559b1e14a831)
+
+El flujo comienza con la asignación de clientes a vendedores específicos. A partir de esa asignación, los vendedores pueden realizar visitas a los clientes para documentar hallazgos y adjuntar archivos multimedia. Además, los vendedores pueden crear órdenes de compra para los clientes, las cuales contienen productos con sus respectivas cantidades. Las órdenes de compra tienen un estado que probablemente se actualiza a lo largo del proceso. El sistema también mantiene un registro del stock actual de los productos disponibles.
 
 ---
 ---
