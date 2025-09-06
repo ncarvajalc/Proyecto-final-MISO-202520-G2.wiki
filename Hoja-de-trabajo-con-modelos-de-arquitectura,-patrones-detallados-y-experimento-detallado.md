@@ -100,6 +100,8 @@ Si el backend no está disponible, el frontend puede informarlo proactivamente, 
 
 Se mostrará el detalle de cada componente principal de la operación a continuación:
 
+![Proyecto Final](https://github.com/user-attachments/assets/efc41f2d-f09a-4e43-99fc-e88d81d93f8c)
+
 
 ### Vista de Información (Modelo de Datos)
 Las vistas de información se han separado por las épicas del proyecto priorizadas:
