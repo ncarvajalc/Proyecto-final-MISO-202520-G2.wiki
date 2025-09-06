@@ -311,12 +311,11 @@ Estas tres tácticas trabajan en conjunto para crear un sistema robusto:
 
 ## Diseño del Experimento
 
-Se determinó que se realizarían 2 experimentos. Uno por cada atributo priorizado: seguridad y disponibilidad. A continuación se encuentran los artefactos que detallan el diseño de cada uno de los experimentos:
+Se determinó que se realizarían 2 experimentos. Dado que no se tiene mayor incertidumbre frente al atributo de seguridad con base en las decisiones arquitectónicas tomadas pero sí en las de disponibilidad, se decidió realizar 2 experimentos para el atributo de disponibilidad:
 
-### Experimento seguridad
+### Experimentos
 
-- [EA-001.pdf](https://github.com/user-attachments/files/22015995/EA-001.pdf)
+- [EA-001.pdf](https://github.com/user-attachments/files/22189369/EA-001.pdf)
+- [EA-002.pdf](https://github.com/user-attachments/files/22189370/EA-002.pdf)
 
-### Experimento disponibilidad
 
-- [EA-002.pdf](https://github.com/user-attachments/files/22016671/EA-002.pdf)
