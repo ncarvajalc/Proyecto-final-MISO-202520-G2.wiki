@@ -142,7 +142,7 @@ Existe un proceso para la carga de archivos que contienen información de produc
 ---
 ---
 
-#### 2. Logística e inventario
+#### 2. Logística e inventario y rutas y seguimiento de flotas
 
 <img src="https://github.com/user-attachments/assets/4aea713a-354f-4658-a609-85443b221ac6" width="800" />
 
