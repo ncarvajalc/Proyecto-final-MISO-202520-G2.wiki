@@ -184,7 +184,8 @@ El flujo comienza con la asignación de clientes a vendedores específicos. A pa
 //TODO: incluir grafico aquí
 
 ### Vista de Despliegue
-<img width="1297" height="2102" alt="modeloDespliegueSemana3 drawio" src="https://github.com/user-attachments/assets/a1ebb814-31b0-44f9-b610-fb260c8155e0" />
+
+<img width="1297" height="2102" alt="modeloDespliegueSemana5 drawio-2" src="https://github.com/user-attachments/assets/cb8ab024-093a-489d-9125-d55e1020bf5e" />
 
 #### Tácticas de Arquitectura 
 
