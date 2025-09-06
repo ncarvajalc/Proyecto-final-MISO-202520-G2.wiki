@@ -56,7 +56,8 @@ Existe un proceso para la carga de archivos que contienen información de produc
 
 #### 2. Logística e inventario
 
-<img width="1445" height="684" alt="Informacion logistica" src="https://github.com/user-attachments/assets/4aea713a-354f-4658-a609-85443b221ac6" />
+<img src="https://github.com/user-attachments/assets/4aea713a-354f-4658-a609-85443b221ac6" width="800" />
+
 
 ##### Flujo de Gestión de Inventario en Bodega
 
