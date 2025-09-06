@@ -394,12 +394,6 @@ Estas tres tácticas trabajan en conjunto para crear un sistema robusto:
 
 Se determinó que se realizarían 2 experimentos. Dado que no se tiene mayor incertidumbre frente al atributo de seguridad con base en las decisiones arquitectónicas tomadas pero sí en las de disponibilidad, se decidió realizar 2 experimentos para el atributo de disponibilidad:
 
-### Estructura de los experimentos
-
-- 
-
-- [Estructura-EA-002.pdf](https://github.com/user-attachments/files/22190086/Diseno.Estrategia.Seguridad.pdf)
-
 ### Experimentos
 
 - [EA-001.pdf](https://github.com/user-attachments/files/22189369/EA-001.pdf)
