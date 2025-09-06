@@ -179,7 +179,7 @@ El flujo comienza con la asignación de clientes a vendedores específicos. A pa
 ---
 ---
 
-#### 6.Transparencia de clientes institucionales (Francisco Semana 5)
+#### 6.Transparencia de clientes institucionales
 
 <img width="1741" height="635" alt="hLRDJXin4BxlKxXSA16HGYjwG0WXWL0hAfKMEAySUyXQUEtjs0v4q8VfC_GHUB6ElIniiXkQL3bbD_FD_ymtU-myHnzAdRtp1PJ0IeukSxVAL1nvoRGou6SLC8k-i2q1sc2ai6W0sTwe9N05b_PEcGcxuTf1be7noi_OrebMzFZ5E7eDNbcpnHuonWPiC51oC3XWek3u_kEd7NPuU75-T4IouN0O4GF3IuY8ASS4-h2_lvC4" src="https://github.com/user-attachments/assets/390bbe4b-d1ca-4e30-bee9-56fb87833473" />
 
