@@ -60,33 +60,33 @@ Existe un proceso para la carga de archivos que contienen información de produc
 
 ##### Flujo de Gestión de Inventario en Bodega
 
-Un usuario o proceso puede iniciar la carga de un archivo que contiene información de inventario en bodegas. Este archivo se registra en la tabla UploadFileInventory, que almacena datos como el nombre del archivo, su ruta y el estado de la carga.
+* Un usuario o proceso puede iniciar la carga de un archivo que contiene información de inventario en bodegas. Este archivo se registra en la tabla UploadFileInventory, que almacena datos como el nombre del archivo, su ruta y el estado de la carga.
 
-El sistema procesa el archivo fila por fila, validando los datos de cada registro de inventario.
+* El sistema procesa el archivo fila por fila, validando los datos de cada registro de inventario.
 
-Por cada fila procesada, se genera un registro en la tabla UploadLogInventory. Este registro captura el estado del procesamiento (row_status), cualquier mensaje de error (error_message) y las referencias al archivo original (UploadFileInventory) y al inventario validado (ProductInventory).
+* Por cada fila procesada, se genera un registro en la tabla UploadLogInventory. Este registro captura el estado del procesamiento (row_status), cualquier mensaje de error (error_message) y las referencias al archivo original (UploadFileInventory) y al inventario validado (ProductInventory).
 
-Si la fila es válida, se crea o actualiza un registro en la tabla ProductInventory, que mantiene la información de los productos almacenados en una bodega específica: número de lote, cantidad disponible, fecha de vencimiento, condiciones de almacenamiento y estado.
+* Si la fila es válida, se crea o actualiza un registro en la tabla ProductInventory, que mantiene la información de los productos almacenados en una bodega específica: número de lote, cantidad disponible, fecha de vencimiento, condiciones de almacenamiento y estado.
 
-La tabla ProductInventory está vinculada a la entidad Warehouse, que representa cada centro de distribución con su nombre, ubicación, tipo de almacenamiento (general, frío o ultrafrío) y capacidad.
+* La tabla ProductInventory está vinculada a la entidad Warehouse, que representa cada centro de distribución con su nombre, ubicación, tipo de almacenamiento (general, frío o ultrafrío) y capacidad.
 
-Adicionalmente, las consultas y operaciones de picking que realicen los operarios quedan registradas en la tabla PickingLog, asociada al inventario correspondiente. Allí se documenta el usuario que ejecutó la acción, la naturaleza de la operación (consulta o picking), el momento en que se realizó y los comentarios registrados.
+* Adicionalmente, las consultas y operaciones de picking que realicen los operarios quedan registradas en la tabla PickingLog, asociada al inventario correspondiente. Allí se documenta el usuario que ejecutó la acción, la naturaleza de la operación (consulta o picking), el momento en que se realizó y los comentarios registrados.
 
 ##### Flujo de Generación y Ejecución de Rutas
 
-El sistema permite a los planificadores logísticos generar rutas de entrega que se almacenan en la tabla Route, la cual contiene la fecha de la ruta, la distancia total, el tiempo estimado, el nivel de prioridad y el estado.
+* El sistema permite a los planificadores logísticos generar rutas de entrega que se almacenan en la tabla Route, la cual contiene la fecha de la ruta, la distancia total, el tiempo estimado, el nivel de prioridad y el estado.
 
-Cada ruta se compone de múltiples paradas registradas en la tabla RouteStop, vinculada a Route. En esta tabla se almacena el cliente a atender, la secuencia de la parada, la hora estimada de llegada y el estado de entrega.
+* Cada ruta se compone de múltiples paradas registradas en la tabla RouteStop, vinculada a Route. En esta tabla se almacena el cliente a atender, la secuencia de la parada, la hora estimada de llegada y el estado de entrega.
 
-Las rutas se asignan a vehículos específicos registrados en la tabla Vehicle, donde se define la placa, el tipo (cadena de frío o estándar), la capacidad y el estado operativo.
+* Las rutas se asignan a vehículos específicos registrados en la tabla Vehicle, donde se define la placa, el tipo (cadena de frío o estándar), la capacidad y el estado operativo.
 
 ##### Flujo de Monitoreo de Flota y Cadena de Frío
 
-Cada vehículo puede ser monitoreado en tiempo real mediante registros en la tabla VehicleTracking, que almacena su ubicación geográfica (latitud y longitud), la temperatura interna, el nivel de carga y la marca temporal del dato.
+* Cada vehículo puede ser monitoreado en tiempo real mediante registros en la tabla VehicleTracking, que almacena su ubicación geográfica (latitud y longitud), la temperatura interna, el nivel de carga y la marca temporal del dato.
 
-Si se detecta que un vehículo de cadena de frío supera los rangos permitidos de temperatura, se genera un evento en la tabla ColdChainAlert. Este evento queda vinculado al vehículo afectado y contiene el tipo de alerta, el valor medido, el rango esperado, el momento de la detección y la persona o rol notificado.
+* Si se detecta que un vehículo de cadena de frío supera los rangos permitidos de temperatura, se genera un evento en la tabla ColdChainAlert. Este evento queda vinculado al vehículo afectado y contiene el tipo de alerta, el valor medido, el rango esperado, el momento de la detección y la persona o rol notificado.
 
-De esta forma, el sistema asegura la trazabilidad de las operaciones logísticas y de almacenamiento, permite reaccionar ante incidentes en tiempo real y garantiza que los productos sensibles lleguen en condiciones óptimas a su destino.
+* De esta forma, el sistema asegura la trazabilidad de las operaciones logísticas y de almacenamiento, permite reaccionar ante incidentes en tiempo real y garantiza que los productos sensibles lleguen en condiciones óptimas a su destino.
 
 ---
 ---
