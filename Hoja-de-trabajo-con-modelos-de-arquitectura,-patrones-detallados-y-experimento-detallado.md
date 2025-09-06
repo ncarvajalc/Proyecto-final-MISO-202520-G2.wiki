@@ -181,7 +181,52 @@ El flujo comienza con la asignación de clientes a vendedores específicos. A pa
 
 #### 6.Transparencia de clientes institucionales (Francisco Semana 5)
 
-//TODO: incluir grafico aquí
+<img width="1741" height="635" alt="hLRDJXin4BxlKxXSA16HGYjwG0WXWL0hAfKMEAySUyXQUEtjs0v4q8VfC_GHUB6ElIniiXkQL3bbD_FD_ymtU-myHnzAdRtp1PJ0IeukSxVAL1nvoRGou6SLC8k-i2q1sc2ai6W0sTwe9N05b_PEcGcxuTf1be7noi_OrebMzFZ5E7eDNbcpnHuonWPiC51oC3XWek3u_kEd7NPuU75-T4IouN0O4GF3IuY8ASS4-h2_lvC4" src="https://github.com/user-attachments/assets/390bbe4b-d1ca-4e30-bee9-56fb87833473" />
+
+##### Flujo de Registro de Clientes Institucionales
+
+Un cliente institucional (hospital, clínica, laboratorio) puede iniciar el proceso de registro en la plataforma.
+Los datos básicos se almacenan en la tabla ClientInstitution, incluyendo nombre, identificación tributaria, tipo de institución, dirección, contacto y estado.
+
+Si el registro se hace de forma masiva, el archivo cargado se guarda en la tabla UploadFileClient, que conserva el nombre, la ruta y el estado de la carga.
+El sistema procesa cada fila del archivo y genera un registro en la tabla UploadLogClient, que documenta el resultado de la validación (row_status), los errores encontrados y la relación con el cliente validado y el archivo de origen.
+
+De esta forma, la identificación tributaria del cliente se valida automáticamente durante el registro y queda trazabilidad del proceso de carga.
+
+##### Flujo de Creación y Autogestión de Pedidos
+
+El cliente institucional puede crear pedidos en cualquier momento a través del portal web o la aplicación móvil.
+Cada pedido queda registrado en la tabla Order, con datos como fecha de creación, estado (recibido, en preparación, en tránsito, entregado o devuelto) y monto total.
+
+Los productos que conforman el pedido se guardan en la tabla OrderDetail, donde se especifican el producto, la cantidad, el precio unitario y el subtotal correspondiente.
+
+El sistema valida la disponibilidad de inventario en tiempo real y confirma de inmediato el pedido, generando un número de orden y un resumen de la solicitud.
+
+##### Flujo de Consulta de Entregas y Seguimiento de Pedidos
+
+Una vez creado un pedido, se pueden programar entregas en la tabla ScheduledDelivery, donde se registra la fecha estimada, el vehículo asignado y el estado.
+
+El seguimiento en tiempo real se gestiona a través de la tabla OrderTracking, que documenta el estado del pedido en cada momento, la ubicación del envío, el tiempo estimado de llegada (ETA) y las actualizaciones relevantes.
+El cliente puede visualizar esta información desde el portal o la app, con tiempos de respuesta inferiores a 2 segundos.
+
+##### Flujo de Catálogo y Documentación de Productos
+
+El cliente tiene acceso a un catálogo digital centralizado, representado en la tabla CatalogProduct, que incluye nombre, descripción, precio y estado de disponibilidad.
+
+Cada producto puede tener asociada información técnica registrada en la tabla TechnicalSheet, como especificaciones, condiciones de almacenamiento y fabricante.
+Adicionalmente, las certificaciones regulatorias vigentes se documentan en la tabla Certification, vinculada a cada producto del catálogo.
+
+Esto permite que el cliente consulte fichas técnicas, compare precios y valide la documentación antes de realizar la compra, garantizando decisiones informadas y cumplimiento normativo.
+
+##### Flujo de Historial de Compras
+
+Todos los pedidos realizados quedan registrados en la tabla PurchaseHistory, vinculada al cliente institucional correspondiente.
+
+El historial permite consultar detalles de pedidos anteriores, incluyendo fechas, productos solicitados, cantidades, estados, devoluciones y observaciones.
+El cliente puede filtrar y buscar información por rango de fechas, estado o producto, e incluso descargar el historial en formatos estándar como PDF o Excel.
+
+Esto asegura trazabilidad completa de todas las transacciones y transparencia en la relación con MediSupply.
+
 
 ### Vista de Despliegue
 
