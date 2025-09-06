@@ -1,4 +1,103 @@
 ## Modelos de Arquitectura
+<img width="1567" height="1254" alt="capas drawio" src="https://github.com/user-attachments/assets/fcb5de58-0616-42b9-8227-5595a1694e94" />
+
+### 1. Capa Web (Capa de Presentación/Frontend)
+
+Esta capa representa la interfaz con el usuario y es donde los clientes interactúan directamente con la aplicación. En el contexto de MediSupply:
+
+- **Componentes:**  
+  El diagrama probablemente mostraría el **Web Client (Aplicativo Web)** y el **Mobile Client (Aplicación Móvil)** como los principales puntos de acceso para los usuarios.  
+  - **Aplicativo Web:** Utilizado principalmente por los equipos administrativos, operativos y directivos de MediSupply. Permite gestionar estratégicamente compras y proveedores, inventario y logística, y la fuerza de ventas.  
+  - **Aplicación Móvil:** Está diseñada para la fuerza comercial en campo y para la autogestión de clientes institucionales.
+
+- **Responsabilidades:**  
+  Proporcionar una interfaz intuitiva, capturar datos del usuario, mostrar información de forma clara y organizada, y enviar solicitudes a la capa de API.  
+  Ejemplos de funcionalidades:  
+  - "Rastrear estado del pedido" (HU-M08)  
+  - "Consultar disponibilidad en tiempo real" (HU-M01)  
+  - "Localizar producto en bodega" (HU-W05)
+
+- **Requisitos de Calidad:**  
+  - Respuestas de consulta inferiores a **2 segundos** en tareas críticas.  
+  - **Visibilidad del estado del sistema** para el usuario.
+
+- **Tecnologías de Desarrollo Móvil:**  
+  Para el Mobile Client, MediSupply podría optar por:  
+  - **Nativo:** Kotlin (Android), Swift/Objective-C (iOS).  
+  - **Multiplataforma/Híbrido:** React Native, Flutter, Ionic.
+
+---
+
+### 2. Capa API (Capa de Aplicación/Backend)
+
+Esta capa es el "eje central de la plataforma tecnológica" de MediSupply, donde reside la lógica de negocio y se procesan las solicitudes de los clientes.
+
+- **Componentes:**
+  - **Load Balancer (Balanceador de Carga):**  
+    Distribuye solicitudes entrantes entre múltiples instancias de servidores/microservicios, asegurando **alta disponibilidad** y **escalabilidad horizontal**. Maneja hasta **400 pedidos/minuto**.
+  - **API Gateway (con Mecanismo de Monitoreo):**  
+    Recibe solicitudes del balanceador y las enruta a los microservicios adecuados.  
+    Incluye monitoreo para validar el **estado de salud de los microservicios** y detectar fallas tempranas. Meta de disponibilidad mensual ≥ **99.95%**.
+  - **Microservicios (Backend Services):**  
+    Cada microservicio tiene responsabilidades específicas:  
+    - **Compras y Proveedores:** Gestión de proveedores, carga de productos (individual/masiva).  
+    - **Logística e Inventario:** Inventario en bodegas, rutas, monitoreo de flota y cadena de frío.  
+    - **Fuerza de Ventas:** Registro de vendedores y planes, visitas, creación de pedidos, recomendaciones por IA.  
+    - **Clientes Institucionales:** Registro y autogestión, estado y seguimiento de pedidos, catálogo, historial de compras.  
+    - **Seguridad y Auditoría:** Control de acceso, MFA, cifrado de datos sensibles, logs de transacciones, alertas por operaciones sospechosas.
+  - **Caché Estratificado:**  
+    - Caché de aplicación (resultados de operaciones costosas).  
+    - Caché distribuido (Redis) para reducir accesos directos a la base de datos.
+
+- **Requisitos de Calidad:**  
+  - **Escalabilidad:** hasta 400 pedidos/min.  
+  - **Latencia:** ≤ 2 segundos en consultas críticas.  
+  - **Disponibilidad:** ≥ 99.95% mensual.  
+  - **Seguridad:** confidencialidad, integridad, trazabilidad.  
+  - Servicios críticos distribuidos en al menos **dos zonas de disponibilidad por región**.
+
+---
+
+### 3. Capa de Datos (Data Layer)
+
+Esta capa se encarga del almacenamiento persistente y temporal de la información del sistema.
+
+- **Componentes:**
+  - **Base de Datos Principal (PostgreSQL):** Almacena datos críticos.  
+  - **Base de Datos Réplica (PostgreSQL):** Copias sincronizadas para alta disponibilidad y distribución de carga de lectura.  
+  - **Caché Distribuido (Redis):** Disminuye latencia y reduce carga en la base de datos.
+
+- **Modelo de Datos:**  
+  Tablas como:  
+  `Supplier`, `Product`, `ProductInventory`, `Warehouse`, `Route`, `VehicleTracking`, `Order`,  
+  `ClientInstitution`, `User`, `Profile`, `Permission`, entre otras.
+
+- **Estrategia de Replicación y Particionamiento:**  
+  - Replicación para disponibilidad y balanceo de carga.  
+  - **Sharding geográfico** para soportar transacciones por expansión regional.
+
+- **Flujos de Datos:**  
+  Ejemplos:  
+  - "Gestión de Proveedores".  
+  - "Consulta de Entregas y Seguimiento de Pedidos".
+
+- **Integración con Sistemas Externos:**  
+  - **Sensores IoT** para monitoreo de cadena de frío.  
+  - **Sistemas externos** (regulatorios o bancarios).
+
+---
+
+### **Resumen**
+
+El diagrama de capas de MediSupply refleja una arquitectura **robusta y distribuida**, diseñada para cumplir con requisitos estrictos de:
+
+- **Disponibilidad**  
+- **Rendimiento**  
+- **Escalabilidad**  
+- **Seguridad**  
+- **Mantenibilidad**
+
+Características críticas para una empresa multinacional de distribución de insumos médicos.
 
 ### Vista de Componentes (o Funcional)
 <img width="1705" height="772" alt="modelo componentes-2 drawio-2" src="https://github.com/user-attachments/assets/dc491005-d981-42d0-a6aa-0270efa044e5" />
