@@ -65,16 +65,9 @@ Esta capa se encarga del almacenamiento persistente y temporal de la informació
 - **Componentes:**
   - **Base de Datos Principal (PostgreSQL):** Almacena datos críticos.  
   - **Base de Datos Réplica (PostgreSQL):** Copias sincronizadas para alta disponibilidad y distribución de carga de lectura.  
-  - **Caché Distribuido (Redis):** Disminuye latencia y reduce carga en la base de datos.
-
-- **Modelo de Datos:**  
-  Tablas como:  
-  `Supplier`, `Product`, `ProductInventory`, `Warehouse`, `Route`, `VehicleTracking`, `Order`,  
-  `ClientInstitution`, `User`, `Profile`, `Permission`, entre otras.
 
 - **Estrategia de Replicación y Particionamiento:**  
   - Replicación para disponibilidad y balanceo de carga.  
-  - **Sharding geográfico** para soportar transacciones por expansión regional.
 
 - **Flujos de Datos:**  
   Ejemplos:  
@@ -87,17 +80,6 @@ Esta capa se encarga del almacenamiento persistente y temporal de la informació
 
 ---
 
-### **Resumen**
-
-El diagrama de capas de MediSupply refleja una arquitectura **robusta y distribuida**, diseñada para cumplir con requisitos estrictos de:
-
-- **Disponibilidad**  
-- **Rendimiento**  
-- **Escalabilidad**  
-- **Seguridad**  
-- **Mantenibilidad**
-
-Características críticas para una empresa multinacional de distribución de insumos médicos.
 
 ### Vista de Componentes (o Funcional)
 <img width="1705" height="772" alt="modelo componentes-2 drawio-2" src="https://github.com/user-attachments/assets/dc491005-d981-42d0-a6aa-0270efa044e5" />
