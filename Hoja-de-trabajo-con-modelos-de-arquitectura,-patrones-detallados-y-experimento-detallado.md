@@ -24,7 +24,7 @@ Esta capa representa la interfaz con el usuario y es donde los clientes interact
 - **Tecnologías de Desarrollo Móvil:**  
   Para el Mobile Client, MediSupply podría optar por:  
   - **Nativo:** Kotlin (Android), Swift/Objective-C (iOS).  
-  - **Multiplataforma/Híbrido:** React Native, Flutter, Ionic.
+  - **Multiplataforma/Híbrido:** React Native.
 
 ---
 
