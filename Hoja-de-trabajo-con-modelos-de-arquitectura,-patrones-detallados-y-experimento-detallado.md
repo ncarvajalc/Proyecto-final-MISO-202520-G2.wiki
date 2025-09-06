@@ -316,6 +316,7 @@ Se determinó que se realizarían 2 experimentos. Dado que no se tiene mayor inc
 ### Experimentos
 
 - [EA-001.pdf](https://github.com/user-attachments/files/22189369/EA-001.pdf)
-- [EA-002.pdf](https://github.com/user-attachments/files/22189370/EA-002.pdf)
+
+- [EA-002.pdf](https://github.com/user-attachments/files/22190032/EA-002.pdf)
 
 
