@@ -93,10 +93,10 @@ Un *Monitor* permite la **detección temprana de fallas**, facilitando la redire
 
 Si el backend no está disponible, el frontend puede informarlo proactivamente, evitando que el usuario intente acciones que fracasarán.
 
+
 ### Diagrama de componentes
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/126efa3e-0956-44d8-81aa-c4b870d258e3" />
-
+<img width="100%" alt="image" alt="diagrama_general" src="https://github.com/user-attachments/assets/25062469-162d-41f0-a34c-f8b72feceacb" />
 
 Se mostrará el detalle de cada componente principal de la operación a continuación:
 
@@ -118,7 +118,7 @@ Este servicio contiene 3 componentes:
 
 #### Servicio de seguridad y auditoría
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/03aa7cf5-9b5d-40d7-be5b-34417842d255" />
+<img width="100%" alt="image" alt="Servicio de Seguridad y Auditoría" src="https://github.com/user-attachments/assets/c2685490-acc3-4340-bbb6-768a6e43c927" />
 
 Este servicio contiene 2 componentes:
 
