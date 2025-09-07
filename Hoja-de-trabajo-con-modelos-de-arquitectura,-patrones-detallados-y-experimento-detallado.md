@@ -80,7 +80,6 @@ Esta capa se encarga del almacenamiento persistente y temporal de la informació
 
 ---
 
-
 ### Vista de Componentes (o Funcional)
 <img width="1705" height="772" alt="modelo componentes-2 drawio-2" src="https://github.com/user-attachments/assets/dc491005-d981-42d0-a6aa-0270efa044e5" />
 
@@ -96,7 +95,8 @@ Si el backend no está disponible, el frontend puede informarlo proactivamente, 
 
 ### Diagrama de componentes
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1fae4f0d-4b5c-48e5-a45d-aaefa5a285c3" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/126efa3e-0956-44d8-81aa-c4b870d258e3" />
+
 
 Se mostrará el detalle de cada componente principal de la operación a continuación:
 
@@ -108,6 +108,8 @@ Todos los componentes se comunican entres sí para intercambiar información de 
 
 #### Servicio de compras y proveedores
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9caa84fb-4998-47d4-ac0c-fdc62b0bb2cf" />
+
 Este servicio contiene 3 componentes:
 
 - Componente de proveedores: Es el encargado del registro y gestión de proveedores
@@ -116,6 +118,8 @@ Este servicio contiene 3 componentes:
 
 #### Servicio de seguridad y auditoría
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/03aa7cf5-9b5d-40d7-be5b-34417842d255" />
+
 Este servicio contiene 2 componentes:
 
 - Componente de control de accesos: Es el componente que regula el control de accesos. Maneja los usuarios y el acceso a nivel de roles para cada una de las operaciones que se realicen en el sistema.
@@ -123,13 +127,17 @@ Este servicio contiene 2 componentes:
 
 #### Servicio de rutas y seguimiento de flotas
 
-Este servicio  contiene 3 componentes
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c535ff7e-1743-4d2f-9d07-f4af268e2e35" />
+
+Este servicio contiene 3 componentes
 
 - Componente de rutas: Es el encargado de gestionar todas las rutas de los camiones y de hacer la recomendación y optimización de rutas.
 - Componente de vehículos: Gestiona las flotas disponibles con todos sus datos.
 - Componente de de condiciones especiales de entrega: Es el encargado de gestionar pedidos especiales tales como los que involucran cadena de frío.
 
 #### Servicio de logística e inventario
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e9dd8dc8-16a3-4bd0-8223-7b1d012c8f3b" />
 
 Este servicio contiene 3 componentes:
 
@@ -138,6 +146,8 @@ Este servicio contiene 3 componentes:
 - Componente de operaciones logísticas: Es el encargado de gestionar las acciones que se realizan con cada uno de los productos y el inventario de las bodegas.
 
 #### Servicio de fuerza de ventas 
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6ea17eb3-d730-4362-b20b-51943ba3f3d2" />
 
 Este servicio contiene 7 componentes:
 
