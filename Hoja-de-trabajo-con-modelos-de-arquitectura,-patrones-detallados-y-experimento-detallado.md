@@ -463,10 +463,10 @@ Se determinó que se realizarían 2 experimentos. Uno por cada atributo prioriza
 ### Diagramas del Experimento:
 
 #### Seguridad
-- [Diagramas Seguridad](https://github.com/user-attachments/files/22198271/Diseno.Estrategia.Seguridad.pdf)
+- [Diagramas de Seguridad](https://github.com/user-attachments/files/22198271/Diseno.Estrategia.Seguridad.pdf)
 
 #### Disponibilidad
-- 
+- [Diagramas de disponibilidad](https://github.com/user-attachments/files/22198561/Diseno.estrategia.disponibilidad.pro.-.refinado.pdf)
 
 ### Experimento
 
