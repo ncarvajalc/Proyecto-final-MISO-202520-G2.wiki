@@ -1,5 +1,6 @@
 # Construcción y Ejecución del Experimento
 Repositorio experimento : https://github.com/maparrat/mediSupply-disponibility-experiment-
+Video experimento:https://youtu.be/TjM7GLKGS5I
 ## 1. Construcción de la Imagen
 
 Se creó una aplicación FastAPI simple con un endpoint `/` y un health check `/health`.  
