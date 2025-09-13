@@ -40,3 +40,6 @@
 - [Estrategia refinada de pruebas - Semana 5](./estrategia-pruebas-refinada-semana-5)
 - [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 5]() // TODO
+
+### Semana 6 
+- [Ejecucion experimento Disponibilidad](./experimento2)
