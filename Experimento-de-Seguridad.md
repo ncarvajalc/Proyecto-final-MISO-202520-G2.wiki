@@ -1,6 +1,8 @@
 # Resultados del Experimento de Seguridad MediSupply
 
-[https://youtu.be/cGBVZPY1Rxs](https://youtu.be/cGBVZPY1Rxs)
+Vídeo explicativo: [https://youtu.be/cGBVZPY1Rxs](https://youtu.be/cGBVZPY1Rxs)
+
+Repositorio de código: [https://github.com/aanieves/mediSupply-security-experiment](https://github.com/aanieves/mediSupply-security-experiment)
 
 ## Objetivo e Hipótesis
 
