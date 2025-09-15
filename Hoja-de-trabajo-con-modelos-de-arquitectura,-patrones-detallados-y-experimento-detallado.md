@@ -1,3 +1,9 @@
+## Resumen semana 6
+
+Tras ejecutar los experimentos se llegó a la conclusión de que la arquitectura propuesta cumple con los ASRs con los que se experimentaron. Por tal motivo, se muestra la arquitectura antes presentada sin ningún ajuste, dado que se validaron las hipótesis de arquitectura planteadas. A continuación se muestra el documento de arquitectura completo:
+
+---
+
 ## Modelos de Arquitectura
 <img width="1567" height="1254" alt="capas drawio" src="https://github.com/user-attachments/assets/fcb5de58-0616-42b9-8227-5595a1694e94" />
 
