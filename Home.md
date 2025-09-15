@@ -34,13 +34,17 @@
 - [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 4](https://voicethread.com/myvoice/thread/31530751/178300279)
 
-### Semana 5 (Actualmente en trabajo)
+### Semana 5
 
 - [Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento-detallado)
 - [Estrategia refinada de pruebas - Semana 5](./estrategia-pruebas-refinada-semana-5)
 - [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 5]() // TODO
+- [Video Semana 5]()
 
 ### Semana 6 
 - [Ejecucion experimento Seguridad](./Experimento-de-Seguridad)
 - [Ejecucion experimento Disponibilidad](./experimento2)
+- [Avance del prototipo web y móvil](./avance-del-prototipo)
+- [Documento de arquitectura](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento-detallado)
+- [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 6]() // TODO
