@@ -47,4 +47,4 @@
 - [Avance del prototipo web y móvil](./avance-del-prototipo)
 - [Documento de arquitectura](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento-detallado)
 - [Actualización del plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 6]() // TODO
+- [Video Semana 6](https://voicethread.com/myvoice/thread/31636615/178816889)
