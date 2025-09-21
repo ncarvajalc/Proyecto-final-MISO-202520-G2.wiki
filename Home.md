@@ -56,4 +56,4 @@
 - [Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento-detallado)
 - [Versión inicial del plan de trabajo Proyecto Final 2](./Version-inicial-de-trabajo-proyecto-final-2)
 - [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 7]() // TODO
+- [Video Semana 7](https://voicethread.com/myvoice/thread/31667990/179028619)
