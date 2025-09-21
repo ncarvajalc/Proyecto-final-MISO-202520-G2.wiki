@@ -50,9 +50,10 @@
 - [Video Semana 6](https://voicethread.com/myvoice/thread/31636615/178816889)
 
 ### Semana 7
-- [Versión final del prototipo](./Prototipos-finales)
-- [Resultados finales de experimentación](./Resultados-de-experimentos)
-- [Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación](./Modelos-de-arquitectura-ajustados)
+- [Versión final del prototipo](./avance-del-prototipo)
+- [Ejecucion experimento Seguridad](./Experimento-de-Seguridad)
+- [Ejecucion experimento Disponibilidad](./experimento2)
+- [Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento-detallado)
 - [Versión inicial del plan de trabajo Proyecto Final 2](./Version-inicial-de-trabajo-proyecto-final-2)
 - [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 7]()
+- [Video Semana 7]() // TODO
