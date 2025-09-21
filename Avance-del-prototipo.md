@@ -5,7 +5,7 @@ El proyecto de Figma completo puede encontrarse en [este enlace](https://www.fig
 Los prototipos interactivos se pueden encontrar en los siguientes enlaces:
 
 - [Prototipo web](https://www.figma.com/proto/sSADDiPr8FRmJimUymDIkg/MediSupply?node-id=105-4&t=HsRGG7apZX6khhwe-1&scaling=scale-down&content-scaling=fixed&page-id=103%3A1188&starting-point-node-id=105%3A4)
-- [Prototipo móvil](https://www.figma.com/proto/sSADDiPr8FRmJimUymDIkg/MediSupply?node-id=125-489&t=8vFuCejdg839JTpA-1&scaling=scale-down&content-scaling=fixed&page-id=103%3A1189&starting-point-node-id=125%3A489)
+- [Prototipo móvil finalizado](https://www.figma.com/proto/sSADDiPr8FRmJimUymDIkg/MediSupply?node-id=125-489&t=8vFuCejdg839JTpA-1&scaling=scale-down&content-scaling=fixed&page-id=103%3A1189&starting-point-node-id=125%3A489)
 
 Se realizó validación de los prototipos con un usuario real con experiencia en UI y UX y mencionó que se vería mejor el uso de colores que evocaran más el propósito de la aplicación y que los textos debían estar centrados. Se iteró sobre el diseño y se obtuvo el resultado que se muestra actualmente.
 
