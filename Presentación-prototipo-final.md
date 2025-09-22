@@ -58,6 +58,8 @@ La estructura mostrada y la composición de cada uno de estos componentes determ
 
 ## Guía de usuario
 
+El propósito de las aplicaciones es que sean el punto de entrada operativo de MeddiSupply en donde la compañía pueda automatizar sus procesos y apuntarle a la mejora continua de sus indicadores clave. Se contará con una aplicación web y una aplicación móvil, cada una con funcionalidades propias.
+
 Para poder hacer uso del prototipo acceda a los links de la primera sección de esta página. Desde allí, verá interfaces tanto para un dispositivo web como uno móvil como se muestra a continuación:
 
 ### Vista prototipo web
