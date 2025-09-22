@@ -57,3 +57,11 @@
 - [Versión inicial del plan de trabajo Proyecto Final 2](./Version-inicial-de-trabajo-proyecto-final-2)
 - [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 7](https://voicethread.com/myvoice/thread/31667990/179028619)
+
+### Semana 8
+- [Documento final de arquitectura](./Hoja-de-trabajo-con-modelos-de-arquitectura,-patrones-detallados-y-experimento-detallado)
+- [Historias de usuario detalladas del Sprint 1 del Proyecto 2](./Version-inicial-de-trabajo-proyecto-final-2)
+- [Presentación del prototipo final](./Presentación-prototipo-final)
+- [Lecciones aprendidas](./Lecciones-aprendidas)
+- [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 8]()
