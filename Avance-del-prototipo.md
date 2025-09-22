@@ -7,7 +7,7 @@ Los prototipos interactivos se pueden encontrar en los siguientes enlaces:
 - [Prototipo web](https://www.figma.com/proto/sSADDiPr8FRmJimUymDIkg/MediSupply?node-id=105-4&t=HsRGG7apZX6khhwe-1&scaling=scale-down&content-scaling=fixed&page-id=103%3A1188&starting-point-node-id=105%3A4)
 - [Prototipo móvil finalizado](https://www.figma.com/proto/sSADDiPr8FRmJimUymDIkg/MediSupply?node-id=125-489&t=8vFuCejdg839JTpA-1&scaling=scale-down&content-scaling=fixed&page-id=103%3A1189&starting-point-node-id=125%3A489)
 
-Se realizó una validación con un usuario real como se muestra en el siguiente [video](./validacion-en-video).
+Se realizó una validación con un usuario real como se muestra en el siguiente [video](https://youtu.be/19NqHEmK3lg).
 
 En cuanto a los temas de accesibilidad, localización e internacionalización se hicieron los siguientes ajustes:
 
