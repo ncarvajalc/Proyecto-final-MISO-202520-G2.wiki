@@ -19,6 +19,12 @@ A continuación, se puede encontrar la arquitectura de navegación utilizada par
 
 <img width="100%" alt="Pasted image 20250908193336" src="https://github.com/user-attachments/assets/6d6af007-0f89-4879-b8b8-f3c82bda8f71" />
 
+### Navegación dentro de la herramienta de prototipado
+
+La herramienta utilizada para los prototipos es [Figma](https://figma.com)
+
+<img width="1461" height="740" alt="image" src="https://github.com/user-attachments/assets/99f4dd51-3d78-4e4e-abec-64fb205d7d8a" />
+
 
 
 ## Guía de usuario
