@@ -1,0 +1,1 @@
+A continuación se encuentra un video con la recopilación de las lecciones aprendidas del proyecto 1, para dar un breve entendimiento de lo realizado a lo largo de las 8 semanas y recomendaciones a futuro para otros equipos que puedan llegar a cursar el proyecto final 1.
