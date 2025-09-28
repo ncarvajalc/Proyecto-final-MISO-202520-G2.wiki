@@ -64,4 +64,4 @@
 - [Presentación del prototipo final](./Presentación-prototipo-final)
 - [Lecciones aprendidas](./Lecciones-aprendidas)
 - [Plan de trabajo y tablero](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 8]()
+- [Video Semana 8](https://voicethread.com/myvoice/thread/31697938/179224085)
