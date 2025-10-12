@@ -1,6 +1,10 @@
-## Bienvenido a la Wiki de Proyecto final MISO 202520 (Grupo 2)
+# Bienvenido a la Wiki de Proyecto final MISO 202520 (Grupo 2)
 
-## Contenido
+## Proyecto 2
+
+- [Flujo de trabajo y estrategia de versionamiento](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
+
+## Proyecto 1
 
 ### Semana 1
 
