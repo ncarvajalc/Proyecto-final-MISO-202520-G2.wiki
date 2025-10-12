@@ -2,6 +2,8 @@
 
 ## Proyecto 2
 
+### Semana 1
+
 - [Flujo de trabajo y estrategia de versionamiento](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 
 ## Proyecto 1
