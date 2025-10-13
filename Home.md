@@ -9,21 +9,6 @@
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 1]() // TODO
 
-### Burndown chart (5 puntos)
-- [Burndown chart](./burndown-chart)
-
-### Velocity chart (5 puntos)
-- [Velocity chart](./velocity-chart)
-
-### Value chart (5 puntos)
-- [Value chart](./value-chart)
-
-### Tablero del Proyecto (15 puntos)
-- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
-
-### Video con evidencias (15 puntos)
-- [Video con evidencias](./video-evidencias)
-
 ## Proyecto 1
 
 ### Semana 1
