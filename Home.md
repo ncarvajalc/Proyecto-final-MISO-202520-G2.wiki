@@ -9,7 +9,7 @@
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 1]() // TODO
 
-## Proyecto 1
+# Proyecto 1
 
 ### Semana 1
 
