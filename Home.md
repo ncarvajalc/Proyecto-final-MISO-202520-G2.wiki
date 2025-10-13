@@ -1,10 +1,28 @@
 # Bienvenido a la Wiki de Proyecto final MISO 202520 (Grupo 2)
 
-## Proyecto 2
+# Proyecto 2
 
-### Semana 1
+## Semana 1
 
-- [Flujo de trabajo y estrategia de versionamiento](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
+- [Configuración del ambiente de trabajo DevOps](./configuracion-ambiente-devops)
+- [Evidencias de avance semanal](./evidencias-avance-semanal-con-gráficos)
+- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 1]() // TODO
+
+### Burndown chart (5 puntos)
+- [Burndown chart](./burndown-chart)
+
+### Velocity chart (5 puntos)
+- [Velocity chart](./velocity-chart)
+
+### Value chart (5 puntos)
+- [Value chart](./value-chart)
+
+### Tablero del Proyecto (15 puntos)
+- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+
+### Video con evidencias (15 puntos)
+- [Video con evidencias](./video-evidencias)
 
 ## Proyecto 1
 
