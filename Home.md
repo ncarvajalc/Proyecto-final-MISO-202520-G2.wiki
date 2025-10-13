@@ -1,15 +1,15 @@
 # Bienvenido a la Wiki de Proyecto final MISO 202520 (Grupo 2)
 
-# Proyecto 2
+## Proyecto 2
 
-## Semana 1
+### Semana 1
 
 - [Configuración del ambiente de trabajo DevOps](./configuracion-ambiente-devops)
 - [Evidencias de avance semanal](./evidencias-avance-semanal-con-gráficos)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 1](https://voicethread.com/myvoice/thread/31771294/179775145)
 
-# Proyecto 1
+## Proyecto 1
 
 ### Semana 1
 
