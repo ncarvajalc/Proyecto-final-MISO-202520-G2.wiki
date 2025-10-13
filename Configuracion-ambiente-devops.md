@@ -14,6 +14,8 @@ Los commits y pull requests se pueden encontrar en el siguiente enlace:
 
 https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/issues?q=is:pr
 
+https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/commits/develop/
+
 Note que se encuentran todos los PRs y por cada de ellos los commits que se han hecho.
 
 
