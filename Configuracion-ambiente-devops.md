@@ -22,11 +22,12 @@ Note que se encuentran todos los PRs y por cada de ellos los commits que se han 
 
 ### Ejecución de pruebas
 
-La ejecución y avance en el plan de pruebas se puede comprobar a partir de los checks que se utilizan en los pipelines de Github Actions implementados en los cuales se ejecutan pruebas unitarias, funcionales y de integración tanto para frontend como para backend. En el video de avance semanal se muestran estos tests a detalle.
+La ejecución y avance en el plan de pruebas se puede comprobar a partir de los checks que se utilizan en los pipelines de Github Actions implementados en los cuales se ejecutan pruebas unitarias, funcionales y de integración tanto para frontend como para backend. En el video de avance semanal se muestran estos tests a detalle. UN ejemplo se encuentra a continuación: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/actions/workflows/backend-tests.yml
 
 ### Peer review 
 
 Se han revisado los PRs de los integrantes y han sido comentados y aprobados por los demás. Un ejemplo de ello se puede encontrar a continuación: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/69
 
-### Revisión automática de código *(opcional)*
-- [Revisión automática de código](./revision-automatica-codigo)
+### Revisión automática de código
+
+Se hizo una incorporación en el código para la generación de reportes con la revisión de código para cada uno de los proyectos como se muestra a continuación: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/86
