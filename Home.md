@@ -9,6 +9,11 @@
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 1](https://voicethread.com/myvoice/thread/31771294/179775145)
 
+
+### Semana 1
+
+- [Retrospectiva sprint 1 ](./retrospectivas1)
+
 ## Proyecto 1
 
 ### Semana 1
