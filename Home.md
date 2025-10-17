@@ -10,7 +10,7 @@
 - [Video Semana 1](https://voicethread.com/myvoice/thread/31771294/179775145)
 
 
-### Semana 1
+### Semana 2
 
 - [Retrospectiva sprint 1 ](./retrospectivas1)
 
