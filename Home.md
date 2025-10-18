@@ -12,14 +12,11 @@
 
 ### Semana 2
 
-- [Burndown Chart del Sprint Actual](./sem2_url_grafica_burndown_sprint)
-- [Gráfica de Velocidad del Equipo](./sem2_url_grafica_velocidad)
-- [Gráfica de Valor de Negocio](./sem2_url_grafica_valor_negocio)
-- [Release Burndown Chart del Proyecto](./sem2_url_release_burndown)
-- [Reporte de Cobertura de Pruebas](./sem2_url_reporte_cobertura_pruebas)
-- [Enlace al Video de Demostración del Sprint](./sem2_url_enlace_video_demostracion)
-- [Informe Consolidado de Retrospectiva del Sprint](./sem2_url_informe_retrospectiva)
-- [Video Semana 2]()
+- [Evidencias de avance DevOps](./evidencias-avances-devops)
+- [Evidencias de cierre de Sprint](./evidencias-de-cierre-de-sprint)
+- [Historias de usuario detalladas del Sprint 2](./historias-de-usuario-detalladas-sprint-2)
+- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 2]() // TODO
 
 ## Proyecto 1
 
