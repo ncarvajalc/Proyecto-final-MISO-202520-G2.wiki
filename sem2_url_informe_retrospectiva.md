@@ -1,6 +1,6 @@
-# 🔄 Retrospectiva Sprint 1
+# Retrospectiva Sprint 1
 
-## 📋 Información General
+## Información general
 
 **Equipo:** Proyecto Final MISO 202520 - G2  
 **Sprint:** Sprint 1  
@@ -14,9 +14,9 @@
 
 ---
 
-## 📊 Resumen del Sprint
+## Resumen del sprint
 
-### Objetivos Cumplidos
+### Objetivos cumplidos
 
 Durante el Sprint 1, el equipo logró avances significativos en la implementación de la infraestructura base del proyecto, estableciendo las bases para el desarrollo continuo de la aplicación.
 
@@ -24,13 +24,13 @@ Durante el Sprint 1, el equipo logró avances significativos en la implementaci�
 
 ---
 
-## 🎯 Logros Principales
+## Logros principales
 
 ### 1. Parametrización de CI/CD
 
 Se implementó exitosamente la integración y despliegue continuo para el proyecto, estableciendo una base sólida para la automatización de pruebas y despliegues.
 
-**📹 Video explicativo:** https://youtu.be/rTlmC8QOUfE?si=pP_eEBg0FrO5Kgfu
+** Video explicativo:** https://youtu.be/rTlmC8QOUfE?si=pP_eEBg0FrO5Kgfu
 
 **Características implementadas:**
 - Pipeline de integración continua en GitHub Actions
@@ -45,29 +45,29 @@ Se implementó exitosamente la integración y despliegue continuo para el proyec
 
 Se mantuvo una gestión ordenada y transparente del Sprint Backlog con asignaciones claras por integrante.
 
-**📋 Sprint Backlog:** https://proyecto-final-miso-202520-g2.atlassian.net/jira/software/c/projects/PFM2G2/boards/2/backlog
+**Sprint Backlog:** https://proyecto-final-miso-202520-g2.atlassian.net/jira/software/c/projects/PFM2G2/boards/2/backlog
 
-### 3. Control de Versiones
+### 3. Control de versiones
 
 Se estableció un flujo de trabajo robusto con commits y pull requests bien documentados.
 
-**🔗 Enlaces:**
+**Enlaces:**
 - **Pull Requests:** https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/issues?q=is:pr
 - **Commits:** https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/commits/develop/
 
-### 4. Revisión de Código (Peer Review)
+### 4. Revisión de código (Peer Review)
 
 Se implementó un proceso efectivo de revisión por pares, donde todos los PRs fueron comentados y aprobados por los demás integrantes del equipo.
 
 **Ejemplo de peer review:** https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/69
 
-### 5. Revisión Automática de Código
+### 5. Revisión automática de código
 
 Se incorporó la generación automática de reportes de revisión de código para ambos proyectos (frontend y backend).
 
 **PR de implementación:** https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/86
 
-### 6. Estrategia de Ambientes
+### 6. Estrategia de ambientes
 
 Se definieron e implementaron múltiples ambientes:
 - **Desarrollo:** Para pruebas y desarrollo activo
@@ -79,7 +79,7 @@ Se definieron e implementaron múltiples ambientes:
 
 
 
-## 🎓 Lecciones Aprendidas
+## Lecciones aprendidas
 
 1. **La sincronización temprana previene retrabajo:** Es crucial definir contratos e interfaces antes de comenzar implementaciones paralelas en microservicios.
 
@@ -91,24 +91,24 @@ Se definieron e implementaron múltiples ambientes:
 
 ---
 
-## 📝 Compromisos para el Sprint 2
+## Compromisos para el Sprint 2
 
 Como equipo, nos comprometemos a:
 
-1. ✅ Implementar al menos 3 de las acciones de mejora propuestas
-2. ✅ Realizar sesiones de diseño técnico para historias que involucren múltiples microservicios
-3. ✅ Documentar contratos de API antes de comenzar la implementación
-4. ✅ Mejorar la comunicación en los daily standups enfocándonos en dependencias e integraciones
-5. ✅ Reducir el retrabajo relacionado con sincronización en al menos un 80%
+1. Implementar al menos 3 de las acciones de mejora propuestas
+2. Realizar sesiones de diseño técnico para historias que involucren múltiples microservicios
+3. Documentar contratos de API antes de comenzar la implementación
+4. Mejorar la comunicación en los daily standups enfocándonos en dependencias e integraciones
+5. Reducir el retrabajo relacionado con sincronización
 
 ---
 
 
 
-## 📅 Próxima Retrospectiva
+## Próxima retrospectiva
 
 **Fecha:** 2 de noviembre
-**Responsable de facilitación:** MigueL Parra
+**Responsable de facilitación:** Miguel Parra
 
 ---
 
