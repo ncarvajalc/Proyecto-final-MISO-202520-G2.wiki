@@ -19,6 +19,7 @@
 - [Reporte de Cobertura de Pruebas](./sem2_url_reporte_cobertura_pruebas)
 - [Enlace al Video de Demostración del Sprint](./sem2_url_enlace_video_demostracion)
 - [Informe Consolidado de Retrospectiva del Sprint](./sem2_url_informe_retrospectiva)
+- [Video Semana 2]()
 
 ## Proyecto 1
 
