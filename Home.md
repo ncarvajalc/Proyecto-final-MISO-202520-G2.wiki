@@ -12,9 +12,6 @@
 
 ### Semana 2
 
-- [Retrospectiva sprint 1 ](./retrospectivas1)
-
-
 | Entregable | Vínculo Entrega |
 | :--- | :--- |
 | **Gráfica de Burndown Chart** | [Burndown Chart del Sprint Actual](./sem2_url_grafica_burndown_sprint) |
