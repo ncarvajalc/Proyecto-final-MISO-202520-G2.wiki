@@ -14,6 +14,17 @@
 
 - [Retrospectiva sprint 1 ](./retrospectivas1)
 
+
+| Entregable | Vínculo Entrega |
+| :--- | :--- |
+| **Gráfica de Burndown Chart** | [Burndown Chart del Sprint Actual](./sem2_url_grafica_burndown_sprint) |
+| **Gráfica de Velocidad** | [Gráfica de Velocidad del Equipo](./sem2_url_grafica_velocidad) |
+| **Gráfica de Valor (de Negocio)** | [Gráfica de Valor de Negocio](./sem2_url_grafica_valor_negocio) |
+| **Release Burndown Chart** | [Release Burndown Chart del Proyecto](./sem2_url_release_burndown) |
+| **Métricas de Cobertura de Pruebas** | [Reporte de Cobertura de Pruebas](./sem2_url_reporte_cobertura_pruebas) |
+| **Demostración de Funcionalidad del Producto** | [Enlace al Video de Demostración del Sprint](./sem2_url_enlace_video_demostracion) |
+| **Informe de Retrospectiva** | [Informe Consolidado de Retrospectiva del Sprint](./sem2_url_informe_retrospectiva) |
+
 ## Proyecto 1
 
 ### Semana 1
