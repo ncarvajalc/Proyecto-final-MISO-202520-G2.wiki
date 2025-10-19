@@ -17,7 +17,7 @@
 - [Historias de usuario detalladas del Sprint 2](./historias-de-usuario-detalladas-sprint-2)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 2](https://voicethread.com/myvoice/thread/31798886)
-- [Video Sprint 1]() // TODO
+- [Video funcionalidades Sprint 1](https://youtu.be/p-8j-US-B5w)
 
 ## Proyecto 1
 
