@@ -12,7 +12,20 @@ https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/blob/develop/scripts
 
 ## Codecoverage chart
 
-// TODO
+### Front (Web)
+
+<img width="779" height="280" alt="image" src="https://github.com/user-attachments/assets/b673ac2c-4f32-4850-905e-2abd661255cf" />
+
+### Backend (PurchasesAndSuppliers)
+
+<img width="577" height="781" alt="image" src="https://github.com/user-attachments/assets/3f721296-f475-4f14-903c-5b2aaf5a22c4" />
+
+### Backend (SalesForce)
+
+<img width="582" height="744" alt="image" src="https://github.com/user-attachments/assets/1e7806c5-4196-45e3-b247-b86ada478395" />
+
+
+###
 
 ## Retrospectiva Sprint 1
 
