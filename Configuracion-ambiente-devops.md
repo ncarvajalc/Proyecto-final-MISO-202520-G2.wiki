@@ -32,7 +32,7 @@ A continuación se muestra el flujo de trabajo que se ha mantenido desde la sema
 
 ### Ejecución de pruebas
 
-La ejecución y avance en el plan de pruebas se puede comprobar a partir de los checks que se utilizan en los pipelines de Github Actions implementados en los cuales se ejecutan pruebas unitarias, funcionales y de integración tanto para frontend como para backend. En el video de avance semanal se muestran estos tests a detalle. Un ejemplo de todas las ejecuciones de los tests, correspondientes a las fechas más recientes, se encuentra a continuación: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/actions/workflows
+La ejecución y avance en el plan de pruebas se puede comprobar a partir de los checks que se utilizan en los pipelines de Github Actions implementados en los cuales se ejecutan pruebas unitarias, funcionales y de integración tanto para frontend como para backend. En el video de avance semanal se muestran estos tests a detalle. Un ejemplo de todas las ejecuciones de los tests, correspondientes a las fechas más recientes, se encuentra a continuación: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/actions
 
 ### Peer review 
 
