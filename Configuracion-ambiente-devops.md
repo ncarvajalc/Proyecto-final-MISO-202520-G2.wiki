@@ -6,6 +6,7 @@ Se muestra una captura de pantalla de Google Cloud con el proyecto mostrando los
 
 <img width="1191" height="616" alt="image" src="https://github.com/user-attachments/assets/cba80905-3a38-44a6-921f-fe045263e701" />
 
+Se puede complementar además con las pruebas automáticas ejecutadas con cada push y pull request en cada una de las ramas. Un ejemplo de esta parametrización se encuentra aquí, donde se puede ver la configuración para cada uno de los flujos de GitHub Actions: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/tree/develop/.github/workflows
 
 ### Sprint Backlog y asignación por integrante
 
