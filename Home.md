@@ -26,6 +26,9 @@
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 3](https://voicethread.com/myvoice/thread/31831506)
 
+### Semana 4 
+- [Retrospective sprint 2](./retros2)
+
 ## Proyecto 1
 
 ### Semana 1
