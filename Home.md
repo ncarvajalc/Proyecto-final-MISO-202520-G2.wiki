@@ -27,6 +27,13 @@
 - [Video Semana 3](https://voicethread.com/myvoice/thread/31831506)
 
 ### Semana 4 
+
+- [Evidencias de avance DevOps](./evidencias-avances-devops)
+- [Evidencias de cierre de Sprint](./evidencias-de-cierre-de-sprint)
+- [Historias de usuario detalladas del Sprint 3](./historias-de-usuario-detalladas-sprint-2)
+- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 2](https://voicethread.com/myvoice/thread/31798886)
+- [Video funcionalidades Sprint 1](https://youtu.be/p-8j-US-B5w)
 - [Retrospective sprint 2](./retros2)
 
 ## Proyecto 1
