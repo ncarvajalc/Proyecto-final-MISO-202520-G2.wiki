@@ -33,7 +33,7 @@
 - [Historias de usuario detalladas del Sprint 3](./historias-de-usuario-detalladas-sprint-3)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 4]() // TODO
-- [Video funcionalidades Sprint 1]() //
+- [Video funcionalidades Sprint 2]() // TODO
 
 ## Proyecto 1
 
