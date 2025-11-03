@@ -20,7 +20,7 @@ La ejecución y avance en el plan de pruebas se puede comprobar a partir de los 
 
 Se hizo uso de Code Review en los PRs. Un ejemplo de ello se puede encontrar a continuación:
 
-https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/137
+https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/148
 
 ## Revisión automática de código
 
