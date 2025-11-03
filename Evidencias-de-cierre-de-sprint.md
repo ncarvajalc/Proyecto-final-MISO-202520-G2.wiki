@@ -24,6 +24,11 @@ https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/blob/develop/scripts
 
 <img width="582" height="744" alt="image" src="https://github.com/user-attachments/assets/1e7806c5-4196-45e3-b247-b86ada478395" />
 
+### Backend (Tracking)
+
+<img width="549" height="851" alt="image" src="https://github.com/user-attachments/assets/43de0961-3ad1-4a7a-8d34-ba4aff08083f" />
+
+
 ### E2E
 
 De estos se puede ver el detalle del reporte en los artefactos de los runs de github actions. A continuación una imagen del reporte generado por Playwright:
