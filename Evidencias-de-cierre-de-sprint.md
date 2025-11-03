@@ -28,6 +28,10 @@ https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/blob/develop/scripts
 
 <img width="549" height="851" alt="image" src="https://github.com/user-attachments/assets/43de0961-3ad1-4a7a-8d34-ba4aff08083f" />
 
+### Backend (Warehouse)
+
+<img width="541" height="827" alt="image" src="https://github.com/user-attachments/assets/035d6cea-bd64-467c-8e9e-f8dfa1702805" />
+
 
 ### E2E
 
