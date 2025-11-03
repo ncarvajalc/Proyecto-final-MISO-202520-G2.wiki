@@ -37,10 +37,11 @@ https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/blob/develop/scripts
 
 De estos se puede ver el detalle del reporte en los artefactos de los runs de github actions. A continuación una imagen del reporte generado por Playwright:
 
-<img width="926" height="340" alt="image" src="https://github.com/user-attachments/assets/3deecf82-986d-4ad7-bc40-08032489dbde" />
+<img width="1022" height="671" alt="image" src="https://github.com/user-attachments/assets/baa4dd80-e1f5-4cdb-83a2-d3835689456f" />
 
 
-## Retrospectiva Sprint 1
+
+## Retrospectiva Sprint 2
 
 ### Información general
 
