@@ -14,7 +14,7 @@ https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/blob/develop/scripts
 
 ### Front (Web)
 
-<img width="779" height="280" alt="image" src="https://github.com/user-attachments/assets/b673ac2c-4f32-4850-905e-2abd661255cf" />
+<img width="773" height="425" alt="image" src="https://github.com/user-attachments/assets/636e7bba-1e7f-484f-990a-8354518f0da6" />
 
 ### Backend (PurchasesAndSuppliers)
 
