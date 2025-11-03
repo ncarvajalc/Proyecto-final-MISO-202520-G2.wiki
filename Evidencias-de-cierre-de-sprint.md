@@ -1,8 +1,8 @@
 ## Burndown chart
 
-A continuación se encuentra el burndown chart generado por Jira, en donde cerramos cada una de las historias propuestas para el Sprint 1:
+A continuación se encuentra el burndown chart generado por Jira, en donde cerramos cada una de las historias propuestas para el Sprint 2:
 
-<img width="1629" height="626" alt="image" src="https://github.com/user-attachments/assets/f63d8839-6afd-4e6a-b942-b61cfc112fc3" />
+https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/148
 
 ## Velocity chart, Value chart y Releaseburndown chart
 
