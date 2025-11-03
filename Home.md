@@ -34,7 +34,6 @@
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 4]() // TODO
 - [Video funcionalidades Sprint 1]() //
-- [Retrospectiva sprint 2](./retros2)
 
 ## Proyecto 1
 
