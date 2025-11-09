@@ -37,7 +37,11 @@
 
 ### Semana 5
 
+- [Configuración del ambiente de trabajo DevOps](./configuracion-ambiente-devops)
+- [Evidencias de avance semanal](./evidencias-avance-semanal-con-gráficos)
 - [Evidencias ASR-19: Disponibilidad en picos de pedidos ](Evidencias-Disponibilidad)
+- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 5]() // TODO
 
 ## Proyecto 1
 
