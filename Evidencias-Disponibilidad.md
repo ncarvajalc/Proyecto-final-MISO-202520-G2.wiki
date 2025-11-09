@@ -1,13 +1,13 @@
-# 🌍 Despliegue Multi-Región de Warehouse en Cloud Run
+# Despliegue Multi-Región de Warehouse en Cloud Run
 
-## 📘 Resumen
+## Resumen
 
 El servicio **`warehouse`** fue configurado para operar en **alta disponibilidad (HA)** mediante un **despliegue multi-región** y un **balanceador de carga global**.  
 Esto permite mantener la continuidad del servicio incluso si una región falla parcial o totalmente.
 
 ---
 
-## 🧱 Componentes Creados
+## Componentes Creados
 
 | Componente | Descripción | Región |
 |-------------|--------------|--------|
@@ -20,7 +20,7 @@ Esto permite mantener la continuidad del servicio incluso si una región falla p
 
 ---
 
-## ⚙️ Flujo de Despliegue
+## Flujo de Despliegue
 
 1. **Se desplegaron dos instancias del servicio `warehouse`** en las regiones:
    - `us-central1` (primaria)
@@ -36,7 +36,7 @@ Esto permite mantener la continuidad del servicio incluso si una región falla p
 
 ---
 
-## 🌐 Comportamiento de Alta Disponibilidad
+## Comportamiento de Alta Disponibilidad
 
 - **Normal operation**:  
   El tráfico se enruta principalmente hacia la región más cercana al usuario o con menor latencia (por ejemplo, `us-central1`).
@@ -53,17 +53,16 @@ Esto permite mantener la continuidad del servicio incluso si una región falla p
 
 ---
 
-## 🔒 Beneficios del Enfoque
+## Beneficios del Enfoque
 
-✅ Alta disponibilidad entre regiones (multi-AZ / multi-region failover)  
-✅ Balanceo de carga global administrado por Google Cloud  
-✅ Reducción del tiempo de inactividad por fallas regionales  
-✅ Escalabilidad independiente por región  
-✅ IP global estática para un único punto de acceso público  
+Alta disponibilidad entre regiones (multi-AZ / multi-region failover)  
+Balanceo de carga global administrado por Google Cloud  
+Reducción del tiempo de inactividad por fallas regionales  
+Escalabilidad independiente por región  
+IP global estática para un único punto de acceso público  
 
 ---
 
 <img width="2396" height="226" alt="image" src="https://github.com/user-attachments/assets/e58e5ca1-47b9-45b5-9c9b-770e60c2e3c8" />
-
 
 <img width="2376" height="1184" alt="image" src="https://github.com/user-attachments/assets/74133269-c6b0-4332-8108-0f3a86ebb439" />
