@@ -37,7 +37,7 @@ La ejecución y avance en el plan de pruebas se puede comprobar a partir de los 
 
 ### Peer review 
 
-Se han revisado los PRs de los integrantes y han sido comentados y aprobados por los demás. Un ejemplo de ello se puede encontrar a continuación: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/143
+Se han revisado los PRs de los integrantes y han sido comentados y aprobados por los demás. Un ejemplo de ello se puede encontrar a continuación: https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/pull/172
 
 ### Revisión automática de código
 
