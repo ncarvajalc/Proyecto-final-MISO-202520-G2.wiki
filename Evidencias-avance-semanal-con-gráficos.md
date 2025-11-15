@@ -2,7 +2,7 @@ A continuación se encuentra la referencia a los gráficos solicitados cada sema
 
 ## Burndown chart
 
-<img width="1211" height="549" alt="image" src="https://github.com/user-attachments/assets/fa01a84f-6c52-40fd-adf1-7a6af2c6d74d" />
+<img width="1181" height="604" alt="image" src="https://github.com/user-attachments/assets/44705dc5-c699-469f-8c88-31ed81beef13" />
 
 ## Velocity chart y Value chart
 
