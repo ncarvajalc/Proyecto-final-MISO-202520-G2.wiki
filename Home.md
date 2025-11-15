@@ -46,8 +46,10 @@
 ### Semana 6
 
 - [Configuración del ambiente de trabajo DevOps](./configuracion-ambiente-devops)
+- [Evidencias de avance semanal](./evidencias-avance-semanal-con-gráficos)
 - [Evidencias ASR-19: Disponibilidad en picos de pedidos v2 ](Evidencias-Disponibilidad-V2)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 6]() //TODO
 
 ## Proyecto 1
 
