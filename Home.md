@@ -49,7 +49,7 @@
 - [Evidencias de avance semanal](./evidencias-avance-semanal-con-gráficos)
 - [Evidencias ASR-19: Disponibilidad en picos de pedidos v2 ](Evidencias-Disponibilidad-V2)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 6]() //TODO
+- [Video Semana 6](https://voicethread.com/myvoice/thread/31917400)
 
 ## Proyecto 1
 
