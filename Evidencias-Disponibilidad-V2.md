@@ -69,10 +69,10 @@ IP global estática para un único punto de acceso público
 
 
 
- 🚀 Escalado Vertical del Módulo de Pedidos e Inventario
+## Escalado Vertical del Módulo de Pedidos e Inventario
 ### Alta disponibilidad y procesamiento en picos de carga
 
-## 🧩 ¿Qué se implementó?
+## ¿Qué se implementó?
 Se habilitó **escalado vertical** en el servicio crítico responsable del procesamiento de pedidos e inventario.  
 Cada instancia ahora opera con **2 vCPUs y 1 GiB de memoria**, permitiendo manejar más solicitudes simultáneas antes de requerir nuevas réplicas.
 
