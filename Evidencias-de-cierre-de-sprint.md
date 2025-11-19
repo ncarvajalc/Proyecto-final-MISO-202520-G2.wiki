@@ -42,15 +42,15 @@ De estos se puede ver el detalle del reporte en los artefactos de los runs de gi
 
 
 
-# Retrospectiva Sprint 2
+# Retrospectiva Sprint 3
 
 ## Información general
 
 **Equipo:** Proyecto Final MISO 202520 - G2  
-**Sprint:** Sprint 2  
-**Fecha de Retrospectiva:** 2 de noviembre  
+**Sprint:** Sprint 3
+**Fecha de Retrospectiva:** 19 de noviembre  
 
-**Participantes:**  
+**Participantes:**
 - Aaron — a.nievesj@uniandes.edu.co  
 - Francisco — f.roblesl@uniandes.edu.co  
 - Javier — j.estupinano@uniandes.edu.co  
@@ -61,63 +61,56 @@ De estos se puede ver el detalle del reporte en los artefactos de los runs de gi
 
 ## Resumen del sprint
 
-Durante el **Sprint 2**, el equipo logró un avance significativo en el desarrollo de la **aplicación móvil**, consolidando gran parte de las funcionalidades planificadas para esta fase.  
-Aunque el progreso fue notable, se presentaron algunos **retos técnicos y de coordinación**, especialmente relacionados con la integración de las pruebas **end-to-end (E2E)** dentro del flujo de trabajo de **feature branches**.
+El **Sprint 3** marcó la etapa final del proyecto, en el cual se centro casi exclusivamente en el desarrollo y cierre de las **HU's para la aplicación móvil**. El equipo logró integrar las vistas finales con el backend y estabilizar el producto para la entrega.
+
+A diferencia de la fase anterior, el flujo de trabajo fue mucho más fluido gracias a la resolución previa de los conflictos de integración. Se logró tener un producto funcional sin deuda técnica y un cierre con mejor ritmo de trabajo.
 
 ---
 
 ## Objetivos cumplidos
 
-### 1. Avance en la aplicación móvil
-Se completó un progreso sustancial en la aplicación móvil, incluyendo la implementación de funcionalidades clave, mejoras en la interfaz y la integración con el backend.  
-Esto permitió contar con una versión funcional que refleja una parte importante del producto final.
+### 1. Finalización de la aplicación móvil
+Se completó el desarrollo de las funcionalidades restantes de la aplicación móvil. La integración con el backend fue exitosa, permitiendo flujos planeados para el sprint 3.
 
-### 2. Integración de pruebas E2E
-Se inició la integración de pruebas E2E para garantizar la calidad del flujo completo de usuario.  
-Aunque se presentaron conflictos durante la integración en la rama principal, se logró identificar las causas y definir un proceso de resolución.
+### 2. Estabilización y Pruebas
+Se ejecutaron las pruebas unitarias y E2E planificadas, asegurando que la aplicación no solo funcionara en aislamiento, sino dentro del flujo completo del sistema. La estabilidad de la rama `main` se mantuvo alta.
 
-### 3. Gestión de backlog y seguimiento del sprint
-Se mantuvo un seguimiento continuo de las tareas y se ajustaron las prioridades según las dependencias y bloqueos detectados, lo que permitió mantener el foco en las historias de mayor valor.
-
-### 4. Colaboración y soporte entre equipos
-El equipo trabajó de manera colaborativa en la resolución de problemas técnicos, compartiendo conocimiento y ayudando a destrabar dependencias críticas.
+### 3. Cumplimiento de la "Definition of Done" (DoD)
+Todos los ítems del backlog seleccionados para este sprint fueron cerrados cumpliendo con los criterios de aceptación y calidad de código establecidos.
 
 ---
 
 ## Logros principales
 
-- Implementación de gran parte de la lógica y vistas principales en la aplicación móvil.  
-- Primeras pruebas E2E en entorno controlado.  
-- Integración parcial de la automatización de pruebas en el pipeline de CI/CD.  
-- Mejor coordinación en la gestión del backlog y asignación de tareas.  
+- **Historias de usuario listas:** La aplicación móvil está terminada según el alcance del proyecto.
+- **Integración Continua Exitosa:** El pipeline de CI/CD procesó las pruebas E2E sin los bloqueos experimentados en el Sprint 2.
+- **Entrega a tiempo:** Se finalizó el desarrollo a tiempo, gracias a la esperiencia de anteriores sprints y mejor conocimiento de los lenguajes de programación.
 
 ---
 
 ## Lecciones aprendidas
 
-1. **La integración continua de pruebas E2E requiere planeación temprana:**  
-   Los conflictos en la rama de integración mostraron la necesidad de coordinar con antelación los cambios y dependencias entre los componentes móvil y backend.  
+1. **La inversión en automatización ahorra tiempo al final:** Haber arreglado el pipeline de pruebas en el sprint pasado nos permitió hacer *deployments* rápidos y seguros en este último sprint.
 
-2. **La comunicación asertiva evita cuellos de botella:**  
-   Mejorar la comunicación, especialmente al reportar bloqueos o avances, ayuda a reducir tiempos de espera y evita trabajo duplicado.  
+2. **Dividir para vencer:** La estrategia de realizar entregas parciales y pequeñas durante la semana fue efectiva para evitar conflictos de fusión (merge conflicts) grandes al final.
 
-3. **No dejar los entregables para el último día:**  
-   Concentrar los esfuerzos finales en los últimos días genera presión innecesaria y reduce el margen para pruebas y validaciones.  
+3. **Foco en la calidad sobre la cantidad:** Priorizar la estabilidad de las funcionalidades existentes sobre agregar nuevas características no planeadas aseguró un producto final robusto.
 
 ---
 
-## Compromisos para el Sprint 3
+## Revisión de Compromisos (Sprint 2 → Sprint 3)
 
-Como equipo, nos comprometemos a:
+En este sprint final, se validó el cumplimiento de los compromisos adquiridos en la retrospectiva anterior:
 
-- Mejorar la **comunicación asertiva** en los dailies y canales de trabajo.  
-- Integrar las **pruebas E2E** de forma controlada y validada dentro del pipeline.  
-- Planificar entregas parciales para evitar acumulación de trabajo en los últimos días del sprint.  
-- Mantener el ritmo de avance en la aplicación móvil, priorizando estabilidad y calidad del código.  
+* **Mejorar la comunicación asertiva:** - **Cumplido.** La comunicación en los canales de trabajo fue fluida y los bloqueos se resolvieron rápidamente.
+* **Integrar las pruebas E2E de forma controlada:** - **Cumplido.** Las pruebas se integraron en el pipeline y sirvieron como red de seguridad para los cambios en la app móvil.
+* **Planificar entregas parciales:** - **Cumplido.** Se realizaron *merges* constantes durante la semana, evitando la acumulación de trabajo para el ultimo momento.
+* **Mantener el ritmo en la app móvil:** - **Cumplido.** Se finalizó el desarrollo móvil con las HU's que se habian planeado.
 
 ---
 
-## Próxima retrospectiva
+## Cierre del Proyecto
 
-**Fecha:** 16 de noviembre  
-**Responsable de facilitación:** Nicolás Carvajal  
+Al ser este el último sprint, no se generan nuevos compromisos de desarrollo. El equipo da por finalizado el ciclo de construcción del proyecto.
+
+**Estado final:** Proyecto completado y listo para demo.
