@@ -51,6 +51,14 @@
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 6](https://voicethread.com/myvoice/thread/31917400)
 
+### Semana 7 
+
+- [Evidencias de avance DevOps](./evidencias-avances-devops)
+- [Evidencias de cierre de Sprint](./evidencias-de-cierre-de-sprint)
+- [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video Semana 4]()
+- [Video funcionalidades Sprint 3]()
+
 ## Proyecto 1
 
 ### Semana 1
