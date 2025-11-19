@@ -56,7 +56,7 @@
 - [Evidencias de avance DevOps](./evidencias-avances-devops)
 - [Evidencias de cierre de Sprint](./evidencias-de-cierre-de-sprint)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 4]()
+- [Video Semana 7]()
 - [Video funcionalidades Sprint 3]()
 
 ## Proyecto 1
