@@ -2,7 +2,11 @@
 
 A continuación se encuentra el burndown chart generado por Jira, en donde cerramos cada una de las historias propuestas para el Sprint 3:
 
+<img width="1211" height="588" alt="image" src="https://github.com/user-attachments/assets/437d4526-71c3-4a48-9792-dc213fa298cc" />
+
+<!--
 <img width="1216" height="626" alt="image" src="https://github.com/user-attachments/assets/9ae12d6b-0385-44bd-8f4a-32e62f84521b" />
+-->
 
 
 ## Velocity chart, Value chart y Releaseburndown chart
