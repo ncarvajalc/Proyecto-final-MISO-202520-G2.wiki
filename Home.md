@@ -53,7 +53,7 @@
 
 ### Semana 7 
 
-- [[Configuración del ambiente de trabajo DevOps](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/configuracion-ambiente-devops)](./evidencias-avances-devops)
+- [Configuración del ambiente de trabajo DevOps](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/configuracion-ambiente-devops)(./evidencias-avances-devops)
 - [Evidencias de cierre de Sprint](./evidencias-de-cierre-de-sprint)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 7]()
