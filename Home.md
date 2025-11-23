@@ -55,6 +55,7 @@
 
 - [Configuración del ambiente de trabajo DevOps](https://github.com/ncarvajalc/Proyecto-final-MISO-202520-G2/wiki/configuracion-ambiente-devops)
 - [Evidencias de cierre de Sprint](./evidencias-de-cierre-de-sprint)
+- [Historias de usuario detalladas del Sprint 3](./historias-de-usuario-detalladas-sprint-3)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video Semana 7]()
 - [Video funcionalidades Sprint 3](https://www.youtube.com/watch?v=CsYIjDUVqVo)
