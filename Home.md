@@ -57,7 +57,7 @@
 - [Evidencias de cierre de Sprint](./evidencias-de-cierre-de-sprint)
 - [Historias de usuario detalladas del Sprint 3](./historias-de-usuario-detalladas-sprint-3)
 - [Tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
-- [Video Semana 7]()
+- [Video Semana 7](https://voicethread.com/myvoice/thread/31949985/181008912)
 - [Video funcionalidades Sprint 3](https://www.youtube.com/watch?v=CsYIjDUVqVo)
 
 ## Proyecto 1
