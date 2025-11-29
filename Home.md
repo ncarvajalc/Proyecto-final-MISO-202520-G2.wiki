@@ -60,6 +60,11 @@
 - [Video Semana 7](https://voicethread.com/myvoice/thread/31949985/181008912)
 - [Video funcionalidades Sprint 3](https://www.youtube.com/watch?v=CsYIjDUVqVo)
 
+### Semana 8
+- [Sustentación del producto]()
+- [Cierre del tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
+- [Video con evidencias del proceso y el producto final desarrollado]()
+
 ## Proyecto 1
 
 ### Semana 1
