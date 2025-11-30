@@ -61,7 +61,7 @@
 - [Video funcionalidades Sprint 3](https://www.youtube.com/watch?v=CsYIjDUVqVo)
 
 ### Semana 8
-- [Sustentación del producto]()
+- [Sustentación del producto](https://voicethread.com/myvoice/thread/31970528/181180944)
 - [Cierre del tablero del proyecto](https://github.com/users/ncarvajalc/projects/4)
 - [Video con evidencias del proceso y el producto final desarrollado](https://youtu.be/iCD9YNNpF9w)
 
